@@ -12,14 +12,14 @@ import {
 
 const serviceImages = {
   packaging: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/9266q1tt_Packaging%20design.png",
-  ecommerce: "https://images.pexels.com/photos/5076516/pexels-photo-5076516.jpeg?w=800",
+  ecommerce: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/6bjk2ebm_Ecommerce.png",
   social: "https://images.unsplash.com/photo-1683721003111-070bcc053d8b?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   retail: "https://images.unsplash.com/photo-1757800945942-cdc006f6f5eb?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   brochure: "https://images.unsplash.com/photo-1707299650048-46495b525d75?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  brand: "https://images.pexels.com/photos/5420989/pexels-photo-5420989.jpeg?w=800",
-  website: "https://images.unsplash.com/photo-1664748512003-8820b08d8161?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  ai: "https://images.unsplash.com/photo-1663177254849-1cc83da42b89?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  corporate: "https://images.pexels.com/photos/7648050/pexels-photo-7648050.jpeg?w=800",
+  brand: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/wk3zvcdn_corporate%20identity.png",
+  website: "https://images.unsplash.com/photo-1706700392626-5279fb90ae73?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  ai: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/8ps7g0cv_ai%20visualization.png",
+  corporate: "https://images.pexels.com/photos/9034771/pexels-photo-9034771.jpeg?w=800",
 };
 
 const services = [
