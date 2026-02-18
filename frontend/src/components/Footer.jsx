@@ -11,25 +11,25 @@ export const Footer = () => {
   };
 
   return (
-    <footer data-testid="footer" className="bg-[#030712] border-t border-white/5">
+    <footer data-testid="footer" className="bg-[#154360] border-t border-[#1A5276]">
       {/* CTA Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div 
           className="rounded-3xl p-12 lg:p-16 text-center relative overflow-hidden"
           style={{
-            background: `linear-gradient(135deg, rgba(124,58,237,0.15) 0%, rgba(6,182,212,0.1) 100%), url(https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600)`,
+            background: `linear-gradient(135deg, rgba(93,173,226,0.2) 0%, rgba(41,128,185,0.15) 100%), url(https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600)`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
           }}
         >
           {/* Overlay */}
-          <div className="absolute inset-0 bg-[#030712]/80 backdrop-blur-sm" />
+          <div className="absolute inset-0 bg-[#154360]/85 backdrop-blur-sm" />
           
           <div className="relative z-10 space-y-6">
             <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-              Ready to <span className="gradient-text">Accelerate</span> Your Brand?
+              Ready to <span className="text-[#5DADE2]">Accelerate</span> Your Brand?
             </h2>
-            <p className="text-slate-300 text-lg max-w-2xl mx-auto">
+            <p className="text-[#A9D8EC] text-lg max-w-2xl mx-auto">
               Let's discuss how Oracle Solutions can help your business move faster and look sharper.
             </p>
             <button
@@ -50,14 +50,14 @@ export const Footer = () => {
           {/* Brand */}
           <div className="space-y-6">
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-600 to-cyan-500 flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#5DADE2] to-[#2980B9] flex items-center justify-center">
                 <Sparkles className="w-5 h-5 text-white" />
               </div>
               <span className="font-outfit text-xl font-bold text-white">
                 Oracle Solutions
               </span>
             </div>
-            <p className="text-slate-400 text-sm leading-relaxed">
+            <p className="text-[#A9D8EC] text-sm leading-relaxed">
               Your execution velocity partner. Quality creative solutions for startups, 
               MSMEs, and growing businesses.
             </p>
@@ -65,24 +65,24 @@ export const Footer = () => {
             <div className="flex gap-4">
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center hover:bg-violet-600/20 hover:border-violet-500/30 transition-colors"
+                className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
                 data-testid="social-linkedin"
               >
-                <Linkedin className="w-4 h-4 text-slate-400" />
+                <Linkedin className="w-4 h-4 text-[#A9D8EC]" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center hover:bg-violet-600/20 hover:border-violet-500/30 transition-colors"
+                className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
                 data-testid="social-instagram"
               >
-                <Instagram className="w-4 h-4 text-slate-400" />
+                <Instagram className="w-4 h-4 text-[#A9D8EC]" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center hover:bg-violet-600/20 hover:border-violet-500/30 transition-colors"
+                className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
                 data-testid="social-twitter"
               >
-                <Twitter className="w-4 h-4 text-slate-400" />
+                <Twitter className="w-4 h-4 text-[#A9D8EC]" />
               </a>
             </div>
           </div>
@@ -95,7 +95,7 @@ export const Footer = () => {
                 <li key={item}>
                   <button
                     onClick={() => scrollToSection(item.toLowerCase().replace(' ', '-'))}
-                    className="text-slate-400 hover:text-violet-400 text-sm transition-colors"
+                    className="text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
                     data-testid={`footer-link-${item.toLowerCase().replace(' ', '-')}`}
                   >
                     {item}
@@ -119,7 +119,7 @@ export const Footer = () => {
                 <li key={item}>
                   <button
                     onClick={() => scrollToSection('services')}
-                    className="text-slate-400 hover:text-violet-400 text-sm transition-colors"
+                    className="text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
                   >
                     {item}
                   </button>
@@ -135,7 +135,7 @@ export const Footer = () => {
               <li>
                 <a
                   href="mailto:hello@oraclesolutions.com"
-                  className="flex items-center gap-3 text-slate-400 hover:text-violet-400 text-sm transition-colors"
+                  className="flex items-center gap-3 text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
                   data-testid="footer-email"
                 >
                   <Mail className="w-4 h-4" />
@@ -145,7 +145,7 @@ export const Footer = () => {
               <li>
                 <a
                   href="tel:+919876543210"
-                  className="flex items-center gap-3 text-slate-400 hover:text-violet-400 text-sm transition-colors"
+                  className="flex items-center gap-3 text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
                   data-testid="footer-phone"
                 >
                   <Phone className="w-4 h-4" />
@@ -153,7 +153,7 @@ export const Footer = () => {
                 </a>
               </li>
               <li>
-                <div className="flex items-start gap-3 text-slate-400 text-sm">
+                <div className="flex items-start gap-3 text-[#A9D8EC] text-sm">
                   <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
                   <span>Mumbai, Maharashtra, India</span>
                 </div>
@@ -163,18 +163,18 @@ export const Footer = () => {
         </div>
 
         {/* Divider */}
-        <div className="section-divider my-12" />
+        <div className="h-px bg-gradient-to-r from-transparent via-[#2980B9]/30 to-transparent my-12" />
 
         {/* Copyright */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-slate-500 text-sm">
+          <p className="text-[#5D6D7E] text-sm">
             © {currentYear} Oracle Solutions. All rights reserved.
           </p>
           <div className="flex gap-6">
-            <a href="#" className="text-slate-500 hover:text-slate-400 text-sm transition-colors">
+            <a href="#" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
               Privacy Policy
             </a>
-            <a href="#" className="text-slate-500 hover:text-slate-400 text-sm transition-colors">
+            <a href="#" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
               Terms of Service
             </a>
           </div>
