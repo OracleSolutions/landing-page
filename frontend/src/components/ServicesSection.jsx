@@ -8,13 +8,12 @@ import {
   Globe,
   Sparkles,
   Presentation,
-  ArrowUpRight,
 } from 'lucide-react';
 
 const serviceImages = {
-  packaging: "https://images.unsplash.com/photo-1635870224948-01dd421f1cb7?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  packaging: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/9266q1tt_Packaging%20design.png",
   ecommerce: "https://images.pexels.com/photos/5076516/pexels-photo-5076516.jpeg?w=800",
-  social: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  social: "https://images.unsplash.com/photo-1683721003111-070bcc053d8b?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   retail: "https://images.unsplash.com/photo-1757800945942-cdc006f6f5eb?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   brochure: "https://images.unsplash.com/photo-1707299650048-46495b525d75?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   brand: "https://images.pexels.com/photos/5420989/pexels-photo-5420989.jpeg?w=800",
@@ -144,12 +143,6 @@ export const ServicesSection = () => {
                 <p className="text-[#5D6D7E] text-sm leading-relaxed">
                   {service.description}
                 </p>
-
-                {/* Arrow */}
-                <div className="mt-4 flex items-center text-[#2980B9] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <span className="text-sm font-medium">Learn more</span>
-                  <ArrowUpRight className="w-4 h-4 ml-1" />
-                </div>
               </div>
             </div>
           ))}
