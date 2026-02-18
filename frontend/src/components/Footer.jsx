@@ -55,7 +55,7 @@ export const Footer = () => {
               <img 
                 src={LOGO_URL} 
                 alt="Oracle Solutions" 
-                className="h-10 w-auto object-contain brightness-0 invert"
+                className="h-10 w-auto object-contain"
               />
             </div>
             <p className="text-[#A9D8EC] text-sm leading-relaxed">
@@ -135,22 +135,32 @@ export const Footer = () => {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="mailto:hello@oraclesolutions.com"
+                  href="mailto:info@oraclesolutions.in"
                   className="flex items-center gap-3 text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
                   data-testid="footer-email"
                 >
                   <Mail className="w-4 h-4" />
-                  hello@oraclesolutions.com
+                  info@oraclesolutions.in
                 </a>
               </li>
               <li>
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+917045143481"
                   className="flex items-center gap-3 text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
                   data-testid="footer-phone"
                 >
                   <Phone className="w-4 h-4" />
-                  +91 98765 43210
+                  +91 7045143481
+                </a>
+              </li>
+              <li>
+                <a
+                  href="tel:+917045143400"
+                  className="flex items-center gap-3 text-[#A9D8EC] hover:text-[#5DADE2] text-sm transition-colors"
+                  data-testid="footer-phone-2"
+                >
+                  <Phone className="w-4 h-4" />
+                  +91 7045143400
                 </a>
               </li>
               <li>
