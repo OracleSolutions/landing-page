@@ -58,7 +58,7 @@ export const HeroSection = () => {
       data-testid="hero-section"
       className="min-h-screen pt-20 relative overflow-hidden"
       style={{
-        background: `linear-gradient(135deg, rgba(3,7,18,0.92) 0%, rgba(30,27,75,0.88) 50%, rgba(3,7,18,0.95) 100%), url(${HERO_BG_IMAGE})`,
+        background: `linear-gradient(135deg, rgba(232,246,252,0.95) 0%, rgba(212,237,247,0.9) 25%, rgba(192,228,242,0.85) 50%, rgba(169,216,236,0.9) 75%, rgba(147,206,230,0.95) 100%), url(${HERO_BG_IMAGE})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
       }}
@@ -68,19 +68,19 @@ export const HeroSection = () => {
           {/* Left Content */}
           <div className="space-y-8 animate-fade-in-up">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-500/10 border border-violet-500/20">
-              <Zap className="w-4 h-4 text-violet-400" />
-              <span className="text-sm text-violet-300 font-medium">Your Execution Velocity Partner</span>
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#2980B9]/10 border border-[#2980B9]/20">
+              <Zap className="w-4 h-4 text-[#2980B9]" />
+              <span className="text-sm text-[#1A5276] font-medium">Your Execution Velocity Partner</span>
             </div>
 
             {/* Headline */}
             <h1 className="font-outfit text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-              <span className="text-white">Creative Solutions for </span>
+              <span className="text-[#154360]">Creative Solutions for </span>
               <span className="gradient-text">Growing Brands</span>
             </h1>
 
             {/* Subheadline */}
-            <p className="text-lg text-slate-400 max-w-xl leading-relaxed">
+            <p className="text-lg text-[#5D6D7E] max-w-xl leading-relaxed">
               Quality design without agency overhead. We help startups and MSMEs move faster 
               and look sharper across every touchpoint—from packaging to digital.
             </p>
@@ -88,16 +88,16 @@ export const HeroSection = () => {
             {/* Trust Indicators */}
             <div className="flex flex-wrap gap-6">
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-lime-400" />
-                <span className="text-slate-300 text-sm">AI-Enabled Speed</span>
+                <CheckCircle2 className="w-5 h-5 text-[#27AE60]" />
+                <span className="text-[#1A5276] text-sm">AI-Enabled Speed</span>
               </div>
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-lime-400" />
-                <span className="text-slate-300 text-sm">Cost-Efficient</span>
+                <CheckCircle2 className="w-5 h-5 text-[#27AE60]" />
+                <span className="text-[#1A5276] text-sm">Cost-Efficient</span>
               </div>
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-lime-400" />
-                <span className="text-slate-300 text-sm">Fast Turnaround</span>
+                <CheckCircle2 className="w-5 h-5 text-[#27AE60]" />
+                <span className="text-[#1A5276] text-sm">Fast Turnaround</span>
               </div>
             </div>
 
@@ -105,15 +105,15 @@ export const HeroSection = () => {
             <div className="flex gap-12 pt-4">
               <div>
                 <div className="stat-number">50+</div>
-                <div className="text-slate-500 text-sm mt-1">Happy Clients</div>
+                <div className="text-[#5D6D7E] text-sm mt-1">Happy Clients</div>
               </div>
               <div>
                 <div className="stat-number">200+</div>
-                <div className="text-slate-500 text-sm mt-1">Projects Delivered</div>
+                <div className="text-[#5D6D7E] text-sm mt-1">Projects Delivered</div>
               </div>
               <div>
                 <div className="stat-number">98%</div>
-                <div className="text-slate-500 text-sm mt-1">Client Satisfaction</div>
+                <div className="text-[#5D6D7E] text-sm mt-1">Client Satisfaction</div>
               </div>
             </div>
           </div>
@@ -125,21 +125,21 @@ export const HeroSection = () => {
           >
             <div className="space-y-6">
               <div>
-                <h2 className="font-outfit text-2xl font-bold text-white mb-2">
+                <h2 className="font-outfit text-2xl font-bold text-[#154360] mb-2">
                   Let's Create Together
                 </h2>
-                <p className="text-slate-400 text-sm">
+                <p className="text-[#5D6D7E] text-sm">
                   Tell us about your project and we'll get back to you within 24 hours.
                 </p>
               </div>
 
               {isSubmitted ? (
                 <div className="flex flex-col items-center justify-center py-12 text-center space-y-4" data-testid="success-message">
-                  <div className="w-16 h-16 rounded-full bg-lime-500/20 flex items-center justify-center">
-                    <CheckCircle2 className="w-8 h-8 text-lime-400" />
+                  <div className="w-16 h-16 rounded-full bg-[#27AE60]/20 flex items-center justify-center">
+                    <CheckCircle2 className="w-8 h-8 text-[#27AE60]" />
                   </div>
-                  <h3 className="font-outfit text-xl font-semibold text-white">Message Sent!</h3>
-                  <p className="text-slate-400">We'll be in touch soon.</p>
+                  <h3 className="font-outfit text-xl font-semibold text-[#154360]">Message Sent!</h3>
+                  <p className="text-[#5D6D7E]">We'll be in touch soon.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4" data-testid="contact-form">
@@ -211,9 +211,9 @@ export const HeroSection = () => {
         </div>
       </div>
 
-      {/* Decorative elements */}
-      <div className="absolute top-1/4 left-10 w-72 h-72 bg-violet-600/20 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-10 w-96 h-96 bg-cyan-500/10 rounded-full blur-[120px] pointer-events-none" />
+      {/* Decorative elements - Blue theme */}
+      <div className="absolute top-1/4 left-10 w-72 h-72 bg-[#5DADE2]/20 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-10 w-96 h-96 bg-[#2980B9]/15 rounded-full blur-[120px] pointer-events-none" />
     </section>
   );
 };
