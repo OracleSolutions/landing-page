@@ -1,5 +1,7 @@
 import { Zap, Brain, Clock, Wallet, Building2, Layers } from 'lucide-react';
 
+const TEAM_IMAGE = "https://images.unsplash.com/photo-1666698809123-44e998e93f23?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbWFya2V0aW5nJTIwY3JlYXRpdmUlMjB0ZWFtfGVufDB8fHx8MTc3MTM5MzAwMnww&ixlib=rb-4.1.0&q=85";
+
 const reasons = [
   {
     icon: Zap,
@@ -47,18 +49,36 @@ export const WhyChooseUs = () => {
       className="py-24 bg-[#0f172a] relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
-        <div className="text-center mb-16 space-y-4">
-          <span className="text-cyan-400 font-medium text-sm tracking-wider uppercase">
-            The Oracle Advantage
-          </span>
-          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-            Why Choose <span className="gradient-text">Oracle Solutions</span>?
-          </h2>
-          <p className="text-slate-400 max-w-2xl mx-auto text-base">
-            We're your execution velocity partner—ensuring your brand moves faster 
-            and looks sharper across every touchpoint.
-          </p>
+        {/* Section Header with Image */}
+        <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+          <div className="space-y-4">
+            <span className="text-cyan-400 font-medium text-sm tracking-wider uppercase">
+              The Oracle Advantage
+            </span>
+            <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+              Why Choose <span className="gradient-text">Oracle Solutions</span>?
+            </h2>
+            <p className="text-slate-400 text-base leading-relaxed">
+              We're your execution velocity partner—ensuring your brand moves faster 
+              and looks sharper across every touchpoint. Our team combines strategic thinking
+              with cutting-edge tools to deliver results that matter.
+            </p>
+          </div>
+          <div className="relative">
+            <div className="rounded-2xl overflow-hidden">
+              <img 
+                src={TEAM_IMAGE} 
+                alt="Creative team at work" 
+                className="w-full h-80 object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#0f172a]/60 to-transparent" />
+            </div>
+            {/* Floating stat card */}
+            <div className="absolute -bottom-6 -left-6 glass rounded-xl p-4 shadow-xl">
+              <div className="text-3xl font-outfit font-bold text-lime-400">10+</div>
+              <div className="text-slate-400 text-sm">Years Experience</div>
+            </div>
+          </div>
         </div>
 
         {/* Reasons Grid */}

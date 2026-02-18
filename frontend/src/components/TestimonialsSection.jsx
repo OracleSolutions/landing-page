@@ -1,5 +1,14 @@
 import { Star, Quote } from 'lucide-react';
 
+const clientImages = [
+  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
+  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
+  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
+  "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
+  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
+  "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
+];
+
 const testimonials = [
   {
     name: 'Rajesh Kumar',
@@ -90,11 +99,11 @@ export const TestimonialsSection = () => {
 
               {/* Author */}
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-violet-600 to-cyan-500 flex items-center justify-center">
-                  <span className="text-white font-outfit font-bold text-lg">
-                    {testimonial.name.charAt(0)}
-                  </span>
-                </div>
+                <img 
+                  src={clientImages[index]} 
+                  alt={testimonial.name}
+                  className="w-12 h-12 rounded-full object-cover border-2 border-violet-500/30"
+                />
                 <div>
                   <h4 className="font-outfit font-semibold text-white">
                     {testimonial.name}

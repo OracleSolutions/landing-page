@@ -14,15 +14,22 @@ export const Footer = () => {
     <footer data-testid="footer" className="bg-[#030712] border-t border-white/5">
       {/* CTA Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="glass rounded-3xl p-12 lg:p-16 text-center relative overflow-hidden">
-          {/* Background glow */}
-          <div className="absolute inset-0 bg-gradient-to-br from-violet-600/10 to-cyan-500/10 pointer-events-none" />
+        <div 
+          className="rounded-3xl p-12 lg:p-16 text-center relative overflow-hidden"
+          style={{
+            background: `linear-gradient(135deg, rgba(124,58,237,0.15) 0%, rgba(6,182,212,0.1) 100%), url(https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600)`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+          }}
+        >
+          {/* Overlay */}
+          <div className="absolute inset-0 bg-[#030712]/80 backdrop-blur-sm" />
           
           <div className="relative z-10 space-y-6">
             <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
               Ready to <span className="gradient-text">Accelerate</span> Your Brand?
             </h2>
-            <p className="text-slate-400 text-lg max-w-2xl mx-auto">
+            <p className="text-slate-300 text-lg max-w-2xl mx-auto">
               Let's discuss how Oracle Solutions can help your business move faster and look sharper.
             </p>
             <button

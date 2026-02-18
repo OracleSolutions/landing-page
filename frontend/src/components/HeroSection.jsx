@@ -9,6 +9,8 @@ import axios from 'axios';
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
+const HERO_BG_IMAGE = "https://images.unsplash.com/photo-1758873268877-3cd8ed329ed8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxjcmVhdGl2ZSUyMGRlc2lnbiUyMGFnZW5jeSUyMHdvcmtzcGFjZXxlbnwwfHx8fDE3NzEzOTI5OTR8MA&ixlib=rb-4.1.0&q=85";
+
 export const HeroSection = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -54,7 +56,12 @@ export const HeroSection = () => {
     <section
       id="hero"
       data-testid="hero-section"
-      className="hero-bg min-h-screen pt-20 relative overflow-hidden"
+      className="min-h-screen pt-20 relative overflow-hidden"
+      style={{
+        background: `linear-gradient(135deg, rgba(3,7,18,0.92) 0%, rgba(30,27,75,0.88) 50%, rgba(3,7,18,0.95) 100%), url(${HERO_BG_IMAGE})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+      }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
