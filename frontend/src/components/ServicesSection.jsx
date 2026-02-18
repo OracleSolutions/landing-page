@@ -94,18 +94,21 @@ export const ServicesSection = () => {
     <section
       id="services"
       data-testid="services-section"
-      className="py-24 bg-[#030712] relative"
+      className="py-24 relative"
+      style={{
+        background: 'linear-gradient(180deg, #E8F6FC 0%, #D4EDF7 100%)',
+      }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
-          <span className="text-violet-400 font-medium text-sm tracking-wider uppercase">
+          <span className="text-[#2980B9] font-medium text-sm tracking-wider uppercase">
             What We Do
           </span>
-          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
             Our Core <span className="gradient-text">Services</span>
           </h2>
-          <p className="text-slate-400 max-w-2xl mx-auto text-base">
+          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-base">
             End-to-end creative solutions across print, digital, and retail—all under one roof.
           </p>
         </div>
@@ -126,7 +129,7 @@ export const ServicesSection = () => {
                   alt={service.title}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
-                <div className={`absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/60 to-transparent`} />
+                <div className={`absolute inset-0 bg-gradient-to-t from-white via-white/60 to-transparent`} />
                 
                 {/* Icon overlay */}
                 <div className={`absolute bottom-4 left-4 icon-box bg-gradient-to-br ${service.color}`}>
@@ -136,15 +139,15 @@ export const ServicesSection = () => {
 
               {/* Content */}
               <div className="p-6">
-                <h3 className="font-outfit text-xl font-semibold text-white mb-2 group-hover:text-violet-300 transition-colors duration-300">
+                <h3 className="font-outfit text-xl font-semibold text-[#154360] mb-2 group-hover:text-[#2980B9] transition-colors duration-300">
                   {service.title}
                 </h3>
-                <p className="text-slate-400 text-sm leading-relaxed">
+                <p className="text-[#5D6D7E] text-sm leading-relaxed">
                   {service.description}
                 </p>
 
                 {/* Arrow */}
-                <div className="mt-4 flex items-center text-violet-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="mt-4 flex items-center text-[#2980B9] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <span className="text-sm font-medium">Learn more</span>
                   <ArrowUpRight className="w-4 h-4 ml-1" />
                 </div>
@@ -155,7 +158,7 @@ export const ServicesSection = () => {
       </div>
 
       {/* Background decoration */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-violet-600/5 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#5DADE2]/10 rounded-full blur-[150px] pointer-events-none" />
     </section>
   );
 };
