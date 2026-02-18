@@ -34,7 +34,7 @@ export const Navbar = () => {
       data-testid="navbar"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#030712]/90 backdrop-blur-xl border-b border-white/5'
+          ? 'bg-white/95 backdrop-blur-xl border-b border-blue-100 shadow-sm'
           : 'bg-transparent'
       }`}
     >
@@ -50,10 +50,10 @@ export const Navbar = () => {
             className="flex items-center gap-2 group"
             data-testid="logo-link"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-600 to-cyan-500 flex items-center justify-center">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#5DADE2] to-[#154360] flex items-center justify-center">
               <Sparkles className="w-5 h-5 text-white" />
             </div>
-            <span className="font-outfit text-xl font-bold text-white group-hover:text-violet-400 transition-colors duration-200">
+            <span className="font-outfit text-xl font-bold text-[#154360] group-hover:text-[#2980B9] transition-colors duration-200">
               Oracle Solutions
             </span>
           </a>
@@ -85,7 +85,7 @@ export const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2 text-white"
+            className="md:hidden p-2 text-[#154360]"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             data-testid="mobile-menu-btn"
           >
@@ -96,7 +96,7 @@ export const Navbar = () => {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div
-            className="md:hidden absolute top-20 left-0 right-0 bg-[#0f172a]/95 backdrop-blur-xl border-b border-white/5 py-6"
+            className="md:hidden absolute top-20 left-0 right-0 bg-white/98 backdrop-blur-xl border-b border-blue-100 py-6 shadow-lg"
             data-testid="mobile-menu"
           >
             <div className="flex flex-col gap-4 px-4">
@@ -104,7 +104,7 @@ export const Navbar = () => {
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className="text-left text-slate-300 hover:text-white py-2 transition-colors"
+                  className="text-left text-[#5D6D7E] hover:text-[#2980B9] py-2 transition-colors"
                   data-testid={`mobile-nav-${link.id}`}
                 >
                   {link.name}
