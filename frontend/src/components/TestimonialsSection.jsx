@@ -28,24 +28,6 @@ const testimonials = [
     content: 'Working with Oracle Solutions has been a game-changer. Their A+ content for Amazon helped us achieve bestseller status. Truly a one-stop solution for all our creative needs.',
     rating: 5,
   },
-  {
-    name: 'Sneha Reddy',
-    role: 'Brand Manager, StyleCraft',
-    content: 'The retail display designs they created for our modern trade presence were outstanding. We saw immediate improvement in customer engagement at the point of sale.',
-    rating: 5,
-  },
-  {
-    name: 'Vikram Singh',
-    role: 'Director, BuildPro Construction',
-    content: 'Our corporate brochure and annual report have never looked better. Oracle Solutions brings a perfect blend of professionalism and creativity that our stakeholders appreciate.',
-    rating: 5,
-  },
-  {
-    name: 'Ananya Gupta',
-    role: 'Founder, Bloom Beauty',
-    content: 'From social media creatives to packaging, Oracle Solutions handles everything for us. Their cost-efficiency without compromising quality is exactly what a startup needs.',
-    rating: 5,
-  },
 ];
 
 export const TestimonialsSection = () => {
@@ -120,18 +102,18 @@ export const TestimonialsSection = () => {
       </div>
 
       {/* Marquee Section */}
-      <div className="mt-20 border-y border-[#2980B9]/10 py-6 overflow-hidden bg-white/50">
+      <div className="mt-20 border-y border-[#2980B9]/20 py-8 overflow-hidden bg-[#154360]">
         <div className="marquee-container">
-          <div className="marquee-content flex items-center gap-12">
+          <div className="marquee-content flex items-center gap-16">
             {[...Array(3)].map((_, setIndex) => (
-              <div key={setIndex} className="flex items-center gap-12">
+              <div key={setIndex} className="flex items-center gap-16">
                 {['Brand Identity', 'Packaging Design', 'E-commerce', 'Social Media', 'Retail', 'Web Design', 'AI Mockups'].map((item, i) => (
                   <span
                     key={`${setIndex}-${i}`}
-                    className="font-outfit text-2xl font-bold text-[#2980B9]/20 whitespace-nowrap flex items-center gap-4"
+                    className="font-outfit text-2xl font-bold text-white/80 whitespace-nowrap flex items-center gap-6"
                   >
                     {item}
-                    <Star className="w-4 h-4 text-[#5DADE2]/50" />
+                    <Star className="w-5 h-5 text-[#F39C12]" />
                   </span>
                 ))}
               </div>
