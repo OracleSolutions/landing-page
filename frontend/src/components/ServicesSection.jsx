@@ -107,7 +107,7 @@ export const ServicesSection = () => {
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
             Our Core <span className="gradient-text">Services</span>
           </h2>
-          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-base">
+          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-lg">
             End-to-end creative solutions across print, digital, and retail—all under one roof.
           </p>
         </div>
@@ -140,7 +140,7 @@ export const ServicesSection = () => {
                 <h3 className="font-outfit text-xl font-semibold text-[#154360] mb-2 group-hover:text-[#2980B9] transition-colors duration-300">
                   {service.title}
                 </h3>
-                <p className="text-[#5D6D7E] text-sm leading-relaxed">
+                <p className="text-[#5D6D7E] text-base leading-relaxed">
                   {service.description}
                 </p>
               </div>

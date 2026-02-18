@@ -89,15 +89,15 @@ export const HeroSection = () => {
             <div className="flex flex-wrap gap-6">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-5 h-5 text-[#27AE60]" />
-                <span className="text-[#1A5276] text-sm">AI-Enabled Speed</span>
+                <span className="text-[#1A5276] text-base">AI-Enabled Speed</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-5 h-5 text-[#27AE60]" />
-                <span className="text-[#1A5276] text-sm">Cost-Efficient</span>
+                <span className="text-[#1A5276] text-base">Cost-Efficient</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-5 h-5 text-[#27AE60]" />
-                <span className="text-[#1A5276] text-sm">Fast Turnaround</span>
+                <span className="text-[#1A5276] text-base">Fast Turnaround</span>
               </div>
             </div>
 
@@ -128,7 +128,7 @@ export const HeroSection = () => {
                 <h2 className="font-outfit text-2xl font-bold text-[#154360] mb-2">
                   Let's Create Together
                 </h2>
-                <p className="text-[#5D6D7E] text-sm">
+                <p className="text-[#5D6D7E] text-base">
                   Tell us about your project and we'll get back to you within 24 hours.
                 </p>
               </div>

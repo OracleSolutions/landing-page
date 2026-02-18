@@ -73,7 +73,7 @@ export const ProcessSection = () => {
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
             Our <span className="gradient-text">Process</span>
           </h2>
-          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-base">
+          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-lg">
             A streamlined approach that ensures quality, speed, and collaboration at every step.
           </p>
         </div>

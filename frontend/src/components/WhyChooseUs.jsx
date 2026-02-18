@@ -61,7 +61,7 @@ export const WhyChooseUs = () => {
             <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
               Why Choose <span className="gradient-text">Oracle Solutions</span>?
             </h2>
-            <p className="text-[#5D6D7E] text-base leading-relaxed">
+            <p className="text-[#5D6D7E] text-lg leading-relaxed">
               We're your execution velocity partner—ensuring your brand moves faster 
               and looks sharper across every touchpoint. Our team combines strategic thinking
               with cutting-edge tools to deliver results that matter.
@@ -110,7 +110,7 @@ export const WhyChooseUs = () => {
                 <h3 className="font-outfit text-xl font-semibold text-[#154360] mb-3">
                   {reason.title}
                 </h3>
-                <p className="text-[#5D6D7E] text-sm leading-relaxed">
+                <p className="text-[#5D6D7E] text-base leading-relaxed">
                   {reason.description}
                 </p>
               </div>

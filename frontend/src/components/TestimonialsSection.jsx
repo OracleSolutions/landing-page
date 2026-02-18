@@ -49,7 +49,7 @@ export const TestimonialsSection = () => {
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
             What Our <span className="gradient-text">Clients Say</span>
           </h2>
-          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-base">
+          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-lg">
             Don't just take our word for it—hear from businesses we've helped grow.
           </p>
         </div>
@@ -78,7 +78,7 @@ export const TestimonialsSection = () => {
               </div>
 
               {/* Content */}
-              <p className="text-[#5D6D7E] text-sm leading-relaxed mb-6">
+              <p className="text-[#5D6D7E] text-base leading-relaxed mb-6">
                 "{testimonial.content}"
               </p>
 

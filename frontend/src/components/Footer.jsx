@@ -65,7 +65,7 @@ export const Footer = () => {
                 className="h-10 w-auto object-contain"
               />
             </div>
-            <p className="text-[#A9D8EC] text-sm leading-relaxed">
+            <p className="text-[#A9D8EC] text-base leading-relaxed">
               Your execution velocity partner. Quality creative solutions for startups, 
               MSMEs, and growing businesses.
             </p>
