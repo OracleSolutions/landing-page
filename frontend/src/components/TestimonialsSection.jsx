@@ -53,18 +53,21 @@ export const TestimonialsSection = () => {
     <section
       id="testimonials"
       data-testid="testimonials-section"
-      className="py-24 bg-[#0f172a] relative overflow-hidden"
+      className="py-24 relative overflow-hidden"
+      style={{
+        background: 'linear-gradient(180deg, #D4EDF7 0%, #E8F6FC 100%)',
+      }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
-          <span className="text-cyan-400 font-medium text-sm tracking-wider uppercase">
+          <span className="text-[#2980B9] font-medium text-sm tracking-wider uppercase">
             Client Love
           </span>
-          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
             What Our <span className="gradient-text">Clients Say</span>
           </h2>
-          <p className="text-slate-400 max-w-2xl mx-auto text-base">
+          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-base">
             Don't just take our word for it—hear from businesses we've helped grow.
           </p>
         </div>
@@ -79,7 +82,7 @@ export const TestimonialsSection = () => {
             >
               {/* Quote Icon */}
               <div className="mb-6">
-                <Quote className="w-10 h-10 text-violet-500/30" />
+                <Quote className="w-10 h-10 text-[#2980B9]/30" />
               </div>
 
               {/* Stars */}
@@ -87,13 +90,13 @@ export const TestimonialsSection = () => {
                 {[...Array(testimonial.rating)].map((_, i) => (
                   <Star
                     key={i}
-                    className="w-4 h-4 fill-amber-400 text-amber-400"
+                    className="w-4 h-4 fill-[#F39C12] text-[#F39C12]"
                   />
                 ))}
               </div>
 
               {/* Content */}
-              <p className="text-slate-300 text-sm leading-relaxed mb-6">
+              <p className="text-[#5D6D7E] text-sm leading-relaxed mb-6">
                 "{testimonial.content}"
               </p>
 
@@ -102,13 +105,13 @@ export const TestimonialsSection = () => {
                 <img 
                   src={clientImages[index]} 
                   alt={testimonial.name}
-                  className="w-12 h-12 rounded-full object-cover border-2 border-violet-500/30"
+                  className="w-12 h-12 rounded-full object-cover border-2 border-[#2980B9]/30"
                 />
                 <div>
-                  <h4 className="font-outfit font-semibold text-white">
+                  <h4 className="font-outfit font-semibold text-[#154360]">
                     {testimonial.name}
                   </h4>
-                  <p className="text-slate-500 text-xs">{testimonial.role}</p>
+                  <p className="text-[#5D6D7E] text-xs">{testimonial.role}</p>
                 </div>
               </div>
             </div>
@@ -117,7 +120,7 @@ export const TestimonialsSection = () => {
       </div>
 
       {/* Marquee Section */}
-      <div className="mt-20 border-y border-white/5 py-6 overflow-hidden">
+      <div className="mt-20 border-y border-[#2980B9]/10 py-6 overflow-hidden bg-white/50">
         <div className="marquee-container">
           <div className="marquee-content flex items-center gap-12">
             {[...Array(3)].map((_, setIndex) => (
@@ -125,10 +128,10 @@ export const TestimonialsSection = () => {
                 {['Brand Identity', 'Packaging Design', 'E-commerce', 'Social Media', 'Retail', 'Web Design', 'AI Mockups'].map((item, i) => (
                   <span
                     key={`${setIndex}-${i}`}
-                    className="font-outfit text-2xl font-bold text-white/10 whitespace-nowrap flex items-center gap-4"
+                    className="font-outfit text-2xl font-bold text-[#2980B9]/20 whitespace-nowrap flex items-center gap-4"
                   >
                     {item}
-                    <Star className="w-4 h-4 text-violet-500/50" />
+                    <Star className="w-4 h-4 text-[#5DADE2]/50" />
                   </span>
                 ))}
               </div>
@@ -138,7 +141,7 @@ export const TestimonialsSection = () => {
       </div>
 
       {/* Background decoration */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-violet-600/3 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#5DADE2]/10 rounded-full blur-[150px] pointer-events-none" />
     </section>
   );
 };
