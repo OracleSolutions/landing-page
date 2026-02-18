@@ -12,15 +12,15 @@ import {
 } from 'lucide-react';
 
 const serviceImages = {
-  packaging: "https://images.unsplash.com/photo-1744911491113-dd50a819472a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxwcm9kdWN0JTIwcGFja2FnaW5nJTIwZGVzaWduJTIwY29sb3JmdWx8ZW58MHx8fHwxNzcxMzkyOTk3fDA&ixlib=rb-4.1.0&q=85",
-  ecommerce: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  packaging: "https://images.unsplash.com/photo-1635870224948-01dd421f1cb7?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  ecommerce: "https://images.pexels.com/photos/5076516/pexels-photo-5076516.jpeg?w=800",
   social: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  retail: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  brochure: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  brand: "https://images.unsplash.com/photo-1616205255812-c07c8102cc02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxicmFuZCUyMGlkZW50aXR5JTIwZGVzaWduJTIwbW9ja3VwfGVufDB8fHx8MTc3MTM5Mjk5OXww&ixlib=rb-4.1.0&q=85",
-  website: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  ai: "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-  corporate: "https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  retail: "https://images.unsplash.com/photo-1757800945942-cdc006f6f5eb?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  brochure: "https://images.unsplash.com/photo-1707299650048-46495b525d75?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  brand: "https://images.pexels.com/photos/5420989/pexels-photo-5420989.jpeg?w=800",
+  website: "https://images.unsplash.com/photo-1664748512003-8820b08d8161?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  ai: "https://images.unsplash.com/photo-1663177254849-1cc83da42b89?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  corporate: "https://images.pexels.com/photos/7648050/pexels-photo-7648050.jpeg?w=800",
 };
 
 const services = [
@@ -123,16 +123,15 @@ export const ServicesSection = () => {
               data-testid={`service-card-${index}`}
             >
               {/* Image */}
-              <div className="relative h-40 overflow-hidden">
+              <div className="relative h-44 overflow-hidden">
                 <img 
                   src={service.image} 
                   alt={service.title}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
-                <div className={`absolute inset-0 bg-gradient-to-t from-white via-white/60 to-transparent`} />
                 
-                {/* Icon overlay */}
-                <div className={`absolute bottom-4 left-4 icon-box bg-gradient-to-br ${service.color}`}>
+                {/* Icon overlay - positioned at bottom right */}
+                <div className={`absolute bottom-3 right-3 w-10 h-10 rounded-lg bg-gradient-to-br ${service.color} flex items-center justify-center shadow-lg`}>
                   <service.icon className="w-5 h-5 text-white" />
                 </div>
               </div>
