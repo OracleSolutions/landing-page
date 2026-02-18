@@ -1,6 +1,6 @@
 import { Zap, Brain, Clock, Wallet, Building2, Layers } from 'lucide-react';
 
-const TEAM_IMAGE = "https://images.unsplash.com/photo-1666698809123-44e998e93f23?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbWFya2V0aW5nJTIwY3JlYXRpdmUlMjB0ZWFtfGVufDB8fHx8MTc3MTM5MzAwMnww&ixlib=rb-4.1.0&q=85";
+const TEAM_IMAGE = "https://images.unsplash.com/flagged/photo-1576485436509-a7d286952b65?crop=entropy&cs=srgb&fm=jpg&q=85&w=800";
 
 const reasons = [
   {
