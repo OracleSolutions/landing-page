@@ -11,7 +11,7 @@ import { Footer } from "./components/Footer";
 
 const LandingPage = () => {
   return (
-    <div className="min-h-screen bg-[#030712]">
+    <div className="min-h-screen" style={{ background: 'linear-gradient(180deg, #E8F6FC 0%, #D4EDF7 100%)' }}>
       <Navbar />
       <main>
         <HeroSection />
@@ -33,9 +33,9 @@ function App() {
         richColors 
         toastOptions={{
           style: {
-            background: '#0f172a',
-            border: '1px solid rgba(255,255,255,0.1)',
-            color: '#f8fafc',
+            background: '#ffffff',
+            border: '1px solid rgba(41,128,185,0.2)',
+            color: '#154360',
           },
         }}
       />
