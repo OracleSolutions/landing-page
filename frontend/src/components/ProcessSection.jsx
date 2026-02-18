@@ -1,5 +1,13 @@
 import { MessageSquare, Lightbulb, PenTool, Rocket, CheckCircle } from 'lucide-react';
 
+const processImages = [
+  "https://images.unsplash.com/photo-1552664730-d307ca884978?crop=entropy&cs=srgb&fm=jpg&q=85&w=600",
+  "https://images.unsplash.com/photo-1531403009284-440f080d1e12?crop=entropy&cs=srgb&fm=jpg&q=85&w=600",
+  "https://images.unsplash.com/photo-1561070791-2526d30994b5?crop=entropy&cs=srgb&fm=jpg&q=85&w=600",
+  "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?crop=entropy&cs=srgb&fm=jpg&q=85&w=600",
+  "https://images.unsplash.com/photo-1533750349088-cd871a92f312?crop=entropy&cs=srgb&fm=jpg&q=85&w=600",
+];
+
 const steps = [
   {
     number: '01',
@@ -73,33 +81,35 @@ export const ProcessSection = () => {
           <div className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-violet-500/50 via-cyan-500/50 to-emerald-500/50" />
 
           {/* Steps */}
-          <div className="space-y-12 lg:space-y-0">
+          <div className="space-y-16 lg:space-y-24">
             {steps.map((step, index) => (
               <div
                 key={step.number}
-                className={`relative lg:flex items-center ${
+                className={`relative lg:flex items-center gap-8 ${
                   index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
                 }`}
                 data-testid={`process-step-${index}`}
               >
-                {/* Content Card */}
-                <div className={`lg:w-1/2 ${index % 2 === 0 ? 'lg:pr-16' : 'lg:pl-16'}`}>
-                  <div className="glass rounded-2xl p-8 relative group hover:-translate-y-1 transition-transform duration-300">
-                    {/* Step Number */}
-                    <div
-                      className={`absolute -top-4 ${
-                        index % 2 === 0 ? 'left-8' : 'right-8 lg:left-8'
-                      }`}
-                    >
-                      <span
-                        className={`font-outfit text-6xl font-bold opacity-10 ${
-                          colorClasses[step.color].split(' ')[2]
-                        }`}
-                      >
-                        {step.number}
-                      </span>
+                {/* Image */}
+                <div className="lg:w-1/2 mb-6 lg:mb-0">
+                  <div className="relative rounded-2xl overflow-hidden group">
+                    <img 
+                      src={processImages[index]} 
+                      alt={step.title}
+                      className="w-full h-64 lg:h-80 object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className={`absolute inset-0 bg-gradient-to-t from-[#030712] via-transparent to-transparent opacity-60`} />
+                    
+                    {/* Step number badge */}
+                    <div className={`absolute top-4 ${index % 2 === 0 ? 'left-4' : 'right-4'} w-14 h-14 rounded-full bg-gradient-to-br ${colorClasses[step.color].split(' ').slice(0, 2).join(' ')} flex items-center justify-center`}>
+                      <span className="font-outfit font-bold text-white text-lg">{step.number}</span>
                     </div>
+                  </div>
+                </div>
 
+                {/* Content Card */}
+                <div className="lg:w-1/2">
+                  <div className="glass rounded-2xl p-8 relative group hover:-translate-y-1 transition-transform duration-300">
                     {/* Icon */}
                     <div
                       className={`w-12 h-12 rounded-xl bg-gradient-to-br ${
@@ -110,10 +120,10 @@ export const ProcessSection = () => {
                     </div>
 
                     {/* Content */}
-                    <h3 className="font-outfit text-xl font-semibold text-white mb-3">
+                    <h3 className="font-outfit text-2xl font-semibold text-white mb-3">
                       {step.title}
                     </h3>
-                    <p className="text-slate-400 text-sm leading-relaxed">
+                    <p className="text-slate-400 text-base leading-relaxed">
                       {step.description}
                     </p>
                   </div>
@@ -123,9 +133,6 @@ export const ProcessSection = () => {
                 <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-[#0f172a] border-2 border-violet-500/50 items-center justify-center z-10">
                   <div className={`w-4 h-4 rounded-full bg-gradient-to-br ${colorClasses[step.color].split(' ').slice(0, 2).join(' ')}`} />
                 </div>
-
-                {/* Empty space for alternating layout */}
-                <div className="hidden lg:block lg:w-1/2" />
               </div>
             ))}
           </div>
