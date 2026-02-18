@@ -6,19 +6,39 @@
 @tailwind utilities;
 
 :root {
-    --bg-default: #030712;
-    --bg-paper: #0f172a;
-    --bg-subtle: #1e293b;
-    --primary-main: #7c3aed;
-    --primary-light: #a78bfa;
-    --primary-dark: #5b21b6;
-    --secondary-main: #06b6d4;
-    --secondary-light: #67e8f9;
-    --accent-lime: #d9f99d;
-    --accent-rose: #f43f5e;
-    --text-primary: #f8fafc;
-    --text-secondary: #94a3b8;
-    --text-muted: #64748b;
+    /* Blue gradient colors from logo */
+    --blue-light: #5DADE2;
+    --blue-medium: #3498DB;
+    --blue-primary: #2980B9;
+    --blue-dark: #1A5276;
+    --blue-navy: #154360;
+    --blue-deep: #0E2F44;
+    
+    /* Background colors - Light blue theme */
+    --bg-default: #E8F6FC;
+    --bg-paper: #D4EDF7;
+    --bg-subtle: #C0E4F2;
+    --bg-white: #FFFFFF;
+    
+    /* Primary colors */
+    --primary-main: #2980B9;
+    --primary-light: #5DADE2;
+    --primary-dark: #1A5276;
+    
+    /* Secondary colors */
+    --secondary-main: #154360;
+    --secondary-light: #1A5276;
+    
+    /* Accent colors */
+    --accent-cyan: #17A2B8;
+    --accent-teal: #138D75;
+    --accent-gold: #F39C12;
+    
+    /* Text colors */
+    --text-primary: #154360;
+    --text-secondary: #1A5276;
+    --text-muted: #5D6D7E;
+    --text-light: #FFFFFF;
 }
 
 * {
@@ -33,17 +53,19 @@ html {
 
 body {
     font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: var(--bg-default);
+    background: linear-gradient(135deg, var(--bg-default) 0%, var(--bg-paper) 50%, var(--bg-subtle) 100%);
     color: var(--text-primary);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     line-height: 1.6;
+    min-height: 100vh;
 }
 
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Outfit', sans-serif;
     letter-spacing: -0.02em;
     line-height: 1.2;
+    color: var(--blue-navy);
 }
 
 /* Custom scrollbar */
@@ -52,46 +74,47 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-track {
-    background: var(--bg-default);
+    background: var(--bg-paper);
 }
 
 ::-webkit-scrollbar-thumb {
-    background: var(--bg-subtle);
+    background: var(--blue-medium);
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: var(--primary-main);
+    background: var(--blue-primary);
 }
 
 /* Selection styling */
 ::selection {
-    background: var(--primary-main);
+    background: var(--blue-medium);
     color: white;
 }
 
-/* Glass effect utility */
+/* Glass effect utility - Light version */
 .glass {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 32px rgba(21, 67, 96, 0.1);
 }
 
-/* Gradient text utility */
+/* Gradient text utility - Blue */
 .gradient-text {
-    background: linear-gradient(to right, #c084fc, #6366f1);
+    background: linear-gradient(135deg, var(--blue-primary) 0%, var(--blue-light) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
 
-/* Glow effect */
+/* Glow effect - Blue */
 .glow-primary {
-    box-shadow: 0 0 30px -5px rgba(124, 58, 237, 0.4);
+    box-shadow: 0 0 30px -5px rgba(41, 128, 185, 0.4);
 }
 
 .glow-secondary {
-    box-shadow: 0 0 30px -5px rgba(6, 182, 212, 0.4);
+    box-shadow: 0 0 30px -5px rgba(93, 173, 226, 0.4);
 }
 
 /* Animation utilities */
@@ -117,10 +140,10 @@ h1, h2, h3, h4, h5, h6 {
 
 @keyframes pulse-glow {
     0%, 100% {
-        box-shadow: 0 0 20px rgba(124, 58, 237, 0.3);
+        box-shadow: 0 0 20px rgba(41, 128, 185, 0.3);
     }
     50% {
-        box-shadow: 0 0 40px rgba(124, 58, 237, 0.6);
+        box-shadow: 0 0 40px rgba(41, 128, 185, 0.6);
     }
 }
 
@@ -145,28 +168,28 @@ h1, h2, h3, h4, h5, h6 {
     animation: marquee 30s linear infinite;
 }
 
-/* Shadcn dark theme overrides */
+/* Shadcn light theme overrides */
 @layer base {
     :root {
-        --background: 222.2 84% 4.9%;
-        --foreground: 210 40% 98%;
-        --card: 222.2 84% 4.9%;
-        --card-foreground: 210 40% 98%;
-        --popover: 222.2 84% 4.9%;
-        --popover-foreground: 210 40% 98%;
-        --primary: 263 70% 50%;
-        --primary-foreground: 210 40% 98%;
-        --secondary: 217.2 32.6% 17.5%;
-        --secondary-foreground: 210 40% 98%;
-        --muted: 217.2 32.6% 17.5%;
-        --muted-foreground: 215 20.2% 65.1%;
-        --accent: 217.2 32.6% 17.5%;
-        --accent-foreground: 210 40% 98%;
-        --destructive: 0 62.8% 30.6%;
-        --destructive-foreground: 210 40% 98%;
-        --border: 217.2 32.6% 17.5%;
-        --input: 217.2 32.6% 17.5%;
-        --ring: 263 70% 50%;
+        --background: 200 50% 95%;
+        --foreground: 200 80% 15%;
+        --card: 0 0% 100%;
+        --card-foreground: 200 80% 15%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 200 80% 15%;
+        --primary: 204 70% 45%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 200 30% 90%;
+        --secondary-foreground: 200 80% 15%;
+        --muted: 200 30% 90%;
+        --muted-foreground: 200 20% 40%;
+        --accent: 200 30% 90%;
+        --accent-foreground: 200 80% 15%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 200 30% 85%;
+        --input: 200 30% 85%;
+        --ring: 204 70% 45%;
         --radius: 0.75rem;
     }
 }
@@ -186,13 +209,13 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 
-/* Noise texture overlay */
-.noise-overlay::before {
+/* Subtle pattern overlay */
+.pattern-overlay::before {
     content: '';
     position: absolute;
     inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-    opacity: 0.03;
+    background-image: radial-gradient(circle at 1px 1px, rgba(41, 128, 185, 0.03) 1px, transparent 0);
+    background-size: 40px 40px;
     pointer-events: none;
     z-index: 1;
 }
