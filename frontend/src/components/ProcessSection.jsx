@@ -59,18 +59,21 @@ export const ProcessSection = () => {
     <section
       id="process"
       data-testid="process-section"
-      className="py-24 bg-[#030712] relative"
+      className="py-24 relative"
+      style={{
+        background: 'linear-gradient(180deg, #A9D8EC 0%, #C0E4F2 50%, #D4EDF7 100%)',
+      }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
-          <span className="text-violet-400 font-medium text-sm tracking-wider uppercase">
+          <span className="text-[#2980B9] font-medium text-sm tracking-wider uppercase">
             How We Work
           </span>
-          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
             Our <span className="gradient-text">Process</span>
           </h2>
-          <p className="text-slate-400 max-w-2xl mx-auto text-base">
+          <p className="text-[#5D6D7E] max-w-2xl mx-auto text-base">
             A streamlined approach that ensures quality, speed, and collaboration at every step.
           </p>
         </div>
@@ -109,7 +112,7 @@ export const ProcessSection = () => {
 
                 {/* Content Card */}
                 <div className="lg:w-1/2">
-                  <div className="glass rounded-2xl p-8 relative group hover:-translate-y-1 transition-transform duration-300">
+                  <div className="glass rounded-2xl p-8 relative group hover:-translate-y-1 transition-transform duration-300 border border-[#2980B9]/10">
                     {/* Icon */}
                     <div
                       className={`w-12 h-12 rounded-xl bg-gradient-to-br ${
@@ -120,17 +123,17 @@ export const ProcessSection = () => {
                     </div>
 
                     {/* Content */}
-                    <h3 className="font-outfit text-2xl font-semibold text-white mb-3">
+                    <h3 className="font-outfit text-2xl font-semibold text-[#154360] mb-3">
                       {step.title}
                     </h3>
-                    <p className="text-slate-400 text-base leading-relaxed">
+                    <p className="text-[#5D6D7E] text-base leading-relaxed">
                       {step.description}
                     </p>
                   </div>
                 </div>
 
                 {/* Center Circle - Desktop */}
-                <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-[#0f172a] border-2 border-violet-500/50 items-center justify-center z-10">
+                <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-[#2980B9]/50 items-center justify-center z-10 shadow-md">
                   <div className={`w-4 h-4 rounded-full bg-gradient-to-br ${colorClasses[step.color].split(' ').slice(0, 2).join(' ')}`} />
                 </div>
               </div>
