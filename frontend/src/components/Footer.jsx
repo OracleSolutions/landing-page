@@ -1,4 +1,6 @@
-import { Sparkles, Mail, Phone, MapPin, ArrowUpRight, Linkedin, Instagram, Twitter } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUpRight, Linkedin, Instagram, Twitter } from 'lucide-react';
+
+const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/fgw5hnaq_Oracle%20Solutions%20logo%20full%404x.png";
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -49,13 +51,12 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="space-y-6">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#5DADE2] to-[#2980B9] flex items-center justify-center">
-                <Sparkles className="w-5 h-5 text-white" />
-              </div>
-              <span className="font-outfit text-xl font-bold text-white">
-                Oracle Solutions
-              </span>
+            <div className="flex items-center">
+              <img 
+                src={LOGO_URL} 
+                alt="Oracle Solutions" 
+                className="h-10 w-auto object-contain brightness-0 invert"
+              />
             </div>
             <p className="text-[#A9D8EC] text-sm leading-relaxed">
               Your execution velocity partner. Quality creative solutions for startups, 

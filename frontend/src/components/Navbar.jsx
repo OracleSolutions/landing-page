@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Sparkles } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Button } from './ui/button';
+
+const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/fgw5hnaq_Oracle%20Solutions%20logo%20full%404x.png";
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -47,15 +49,14 @@ export const Navbar = () => {
               e.preventDefault();
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="flex items-center gap-2 group"
+            className="flex items-center group"
             data-testid="logo-link"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#5DADE2] to-[#154360] flex items-center justify-center">
-              <Sparkles className="w-5 h-5 text-white" />
-            </div>
-            <span className="font-outfit text-xl font-bold text-[#154360] group-hover:text-[#2980B9] transition-colors duration-200">
-              Oracle Solutions
-            </span>
+            <img 
+              src={LOGO_URL} 
+              alt="Oracle Solutions" 
+              className="h-10 md:h-12 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Navigation */}
