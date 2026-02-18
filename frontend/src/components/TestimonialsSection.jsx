@@ -1,0 +1,135 @@
+import { Star, Quote } from 'lucide-react';
+
+const testimonials = [
+  {
+    name: 'Rajesh Kumar',
+    role: 'Founder, FreshBite Foods',
+    content: 'Oracle Solutions transformed our packaging design completely. The new look helped us stand out on retail shelves and increased our sales by 40%. Their understanding of FMCG is exceptional.',
+    rating: 5,
+  },
+  {
+    name: 'Priya Sharma',
+    role: 'Marketing Head, TechStart India',
+    content: 'Fast, professional, and creative. They delivered our entire brand identity and website within weeks. The AI-powered mockups saved us so much time in the approval process.',
+    rating: 5,
+  },
+  {
+    name: 'Amit Patel',
+    role: 'CEO, GreenLeaf Organics',
+    content: 'Working with Oracle Solutions has been a game-changer. Their A+ content for Amazon helped us achieve bestseller status. Truly a one-stop solution for all our creative needs.',
+    rating: 5,
+  },
+  {
+    name: 'Sneha Reddy',
+    role: 'Brand Manager, StyleCraft',
+    content: 'The retail display designs they created for our modern trade presence were outstanding. We saw immediate improvement in customer engagement at the point of sale.',
+    rating: 5,
+  },
+  {
+    name: 'Vikram Singh',
+    role: 'Director, BuildPro Construction',
+    content: 'Our corporate brochure and annual report have never looked better. Oracle Solutions brings a perfect blend of professionalism and creativity that our stakeholders appreciate.',
+    rating: 5,
+  },
+  {
+    name: 'Ananya Gupta',
+    role: 'Founder, Bloom Beauty',
+    content: 'From social media creatives to packaging, Oracle Solutions handles everything for us. Their cost-efficiency without compromising quality is exactly what a startup needs.',
+    rating: 5,
+  },
+];
+
+export const TestimonialsSection = () => {
+  return (
+    <section
+      id="testimonials"
+      data-testid="testimonials-section"
+      className="py-24 bg-[#0f172a] relative overflow-hidden"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div className="text-center mb-16 space-y-4">
+          <span className="text-cyan-400 font-medium text-sm tracking-wider uppercase">
+            Client Love
+          </span>
+          <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+            What Our <span className="gradient-text">Clients Say</span>
+          </h2>
+          <p className="text-slate-400 max-w-2xl mx-auto text-base">
+            Don't just take our word for it—hear from businesses we've helped grow.
+          </p>
+        </div>
+
+        {/* Testimonials Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {testimonials.map((testimonial, index) => (
+            <div
+              key={testimonial.name}
+              className="testimonial-card p-8 group"
+              data-testid={`testimonial-card-${index}`}
+            >
+              {/* Quote Icon */}
+              <div className="mb-6">
+                <Quote className="w-10 h-10 text-violet-500/30" />
+              </div>
+
+              {/* Stars */}
+              <div className="flex gap-1 mb-4">
+                {[...Array(testimonial.rating)].map((_, i) => (
+                  <Star
+                    key={i}
+                    className="w-4 h-4 fill-amber-400 text-amber-400"
+                  />
+                ))}
+              </div>
+
+              {/* Content */}
+              <p className="text-slate-300 text-sm leading-relaxed mb-6">
+                "{testimonial.content}"
+              </p>
+
+              {/* Author */}
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-violet-600 to-cyan-500 flex items-center justify-center">
+                  <span className="text-white font-outfit font-bold text-lg">
+                    {testimonial.name.charAt(0)}
+                  </span>
+                </div>
+                <div>
+                  <h4 className="font-outfit font-semibold text-white">
+                    {testimonial.name}
+                  </h4>
+                  <p className="text-slate-500 text-xs">{testimonial.role}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Marquee Section */}
+      <div className="mt-20 border-y border-white/5 py-6 overflow-hidden">
+        <div className="marquee-container">
+          <div className="marquee-content flex items-center gap-12">
+            {[...Array(3)].map((_, setIndex) => (
+              <div key={setIndex} className="flex items-center gap-12">
+                {['Brand Identity', 'Packaging Design', 'E-commerce', 'Social Media', 'Retail', 'Web Design', 'AI Mockups'].map((item, i) => (
+                  <span
+                    key={`${setIndex}-${i}`}
+                    className="font-outfit text-2xl font-bold text-white/10 whitespace-nowrap flex items-center gap-4"
+                  >
+                    {item}
+                    <Star className="w-4 h-4 text-violet-500/50" />
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Background decoration */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-violet-600/3 rounded-full blur-[150px] pointer-events-none" />
+    </section>
+  );
+};
