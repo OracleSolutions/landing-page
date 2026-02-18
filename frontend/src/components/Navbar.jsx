@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Button } from './ui/button';
 
-const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/fgw5hnaq_Oracle%20Solutions%20logo%20full%404x.png";
+const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/thbi9s8o_logo%20colored%404x.png";
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
