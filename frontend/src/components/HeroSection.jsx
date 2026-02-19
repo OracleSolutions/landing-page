@@ -75,14 +75,14 @@ export const HeroSection = () => {
 
             {/* Headline */}
             <h1 className="font-outfit text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-              <span className="text-[#154360]">Creative Solutions for </span>
-              <span className="gradient-text">Growing Brands</span>
+              <span className="text-[#154360]">Creative Design Services for </span>
+              <span className="gradient-text">MSMEs & Startups</span>
+              <span className="text-[#154360]"> in Mumbai & Pune</span>
             </h1>
 
             {/* Subheadline */}
             <p className="text-lg text-[#5D6D7E] max-w-xl leading-relaxed">
-              Quality design without agency overhead. We help startups and MSMEs move faster 
-              and look sharper across every touchpoint—from packaging to digital.
+              Packaging, Branding, Marketplace Creatives & Retail Design — Delivered Fast.
             </p>
 
             {/* Trust Indicators */}
