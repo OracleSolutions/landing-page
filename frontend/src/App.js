@@ -8,6 +8,7 @@ import { WhyChooseUs } from "./components/WhyChooseUs";
 import { ProcessSection } from "./components/ProcessSection";
 import { TestimonialsSection } from "./components/TestimonialsSection";
 import { Footer } from "./components/Footer";
+import { WhatsAppWidget } from "./components/WhatsAppWidget";
 
 const LandingPage = () => {
   return (
@@ -45,6 +46,7 @@ function App() {
           <Route path="*" element={<LandingPage />} />
         </Routes>
       </BrowserRouter>
+      <WhatsAppWidget />
     </div>
   );
 }
