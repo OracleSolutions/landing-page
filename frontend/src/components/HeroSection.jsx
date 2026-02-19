@@ -75,13 +75,13 @@ export const HeroSection = () => {
 
             {/* Headline */}
             <h1 className="font-outfit text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-              <span className="text-[#154360]">Creative Design Services for </span>
-              <span className="gradient-text">MSMEs & Startups</span>
-              <span className="text-[#154360]"> in Mumbai & Pune</span>
+              <span className="gradient-text">AI-enabled</span>
+              <span className="text-[#154360]"> Creative Design Specialists for Growing </span>
+              <span className="gradient-text">B2B, B2C companies & Startups</span>
             </h1>
 
             {/* Subheadline */}
-            <p className="text-lg text-[#5D6D7E] max-w-xl leading-relaxed">
+            <p className="text-xl font-bold text-[#154360] max-w-xl leading-relaxed">
               Packaging, Branding, Marketplace Creatives & Retail Design — Delivered Fast.
             </p>
 
@@ -126,7 +126,7 @@ export const HeroSection = () => {
             <div className="space-y-6">
               <div>
                 <h2 className="font-outfit text-2xl font-bold text-[#154360] mb-2">
-                  Let's Create Together
+                  Book a 15-Min Strategy Call
                 </h2>
                 <p className="text-[#5D6D7E] text-base">
                   Tell us about your project and we'll get back to you within 24 hours.
