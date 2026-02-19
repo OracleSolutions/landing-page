@@ -4,11 +4,15 @@ from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
+import ssl
 from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict, EmailStr
 from typing import List, Optional
 import uuid
 from datetime import datetime, timezone
+import aiosmtplib
+from email.mime.text import MIMEText
+from email.mime.multipart import MIMEMultipart
 
 
 ROOT_DIR = Path(__file__).parent
@@ -19,11 +23,25 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
+# SMTP Configuration
+SMTP_SERVER = os.environ.get('SMTP_SERVER', '')
+SMTP_PORT = int(os.environ.get('SMTP_PORT', 465))
+SMTP_USERNAME = os.environ.get('SMTP_USERNAME', '')
+SMTP_PASSWORD = os.environ.get('SMTP_PASSWORD', '')
+NOTIFICATION_EMAIL = os.environ.get('NOTIFICATION_EMAIL', '')
+
 # Create the main app without a prefix
 app = FastAPI()
 
 # Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
+
+# Configure logging
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
 
 
 # Define Models
@@ -65,6 +83,109 @@ class ContactSubmissionResponse(BaseModel):
     status: str
 
 
+# Email sending function
+async def send_notification_email(name: str, email: str, phone: str, message: str):
+    """Send email notification for new contact form submission"""
+    if not all([SMTP_SERVER, SMTP_USERNAME, SMTP_PASSWORD, NOTIFICATION_EMAIL]):
+        logger.warning("SMTP not configured, skipping email notification")
+        return False
+    
+    try:
+        # Create email message
+        msg = MIMEMultipart('alternative')
+        msg['Subject'] = f'New Enquiry from {name} - Oracle Solutions Website'
+        msg['From'] = SMTP_USERNAME
+        msg['To'] = NOTIFICATION_EMAIL
+        
+        # Plain text version
+        text_content = f"""
+New Enquiry Received
+
+Name: {name}
+Email: {email}
+Phone: {phone}
+
+Message:
+{message}
+
+---
+This enquiry was submitted via the Oracle Solutions website.
+        """
+        
+        # HTML version
+        html_content = f"""
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {{ font-family: Arial, sans-serif; line-height: 1.6; color: #154360; }}
+        .container {{ max-width: 600px; margin: 0 auto; padding: 20px; }}
+        .header {{ background: linear-gradient(135deg, #2980B9, #154360); color: white; padding: 20px; border-radius: 10px 10px 0 0; }}
+        .content {{ background: #f8f9fa; padding: 20px; border: 1px solid #e9ecef; }}
+        .field {{ margin-bottom: 15px; }}
+        .label {{ font-weight: bold; color: #2980B9; }}
+        .value {{ margin-top: 5px; padding: 10px; background: white; border-radius: 5px; border-left: 3px solid #2980B9; }}
+        .footer {{ background: #154360; color: #A9D8EC; padding: 15px; text-align: center; border-radius: 0 0 10px 10px; font-size: 12px; }}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2 style="margin: 0;">New Enquiry Received</h2>
+            <p style="margin: 5px 0 0 0; opacity: 0.9;">Oracle Solutions Website</p>
+        </div>
+        <div class="content">
+            <div class="field">
+                <div class="label">Name</div>
+                <div class="value">{name}</div>
+            </div>
+            <div class="field">
+                <div class="label">Email</div>
+                <div class="value"><a href="mailto:{email}" style="color: #2980B9;">{email}</a></div>
+            </div>
+            <div class="field">
+                <div class="label">Phone</div>
+                <div class="value"><a href="tel:{phone}" style="color: #2980B9;">{phone}</a></div>
+            </div>
+            <div class="field">
+                <div class="label">Message / Services Interested</div>
+                <div class="value" style="white-space: pre-wrap;">{message}</div>
+            </div>
+        </div>
+        <div class="footer">
+            This enquiry was submitted via the Oracle Solutions website.<br>
+            © {datetime.now().year} Oracle Solutions
+        </div>
+    </div>
+</body>
+</html>
+        """
+        
+        msg.attach(MIMEText(text_content, 'plain'))
+        msg.attach(MIMEText(html_content, 'html'))
+        
+        # Create SSL context
+        context = ssl.create_default_context()
+        
+        # Send email using SSL
+        await aiosmtplib.send(
+            msg,
+            hostname=SMTP_SERVER,
+            port=SMTP_PORT,
+            username=SMTP_USERNAME,
+            password=SMTP_PASSWORD,
+            use_tls=True,
+            tls_context=context
+        )
+        
+        logger.info(f"Email notification sent successfully to {NOTIFICATION_EMAIL}")
+        return True
+        
+    except Exception as e:
+        logger.error(f"Failed to send email notification: {str(e)}")
+        return False
+
+
 # Routes
 @api_router.get("/")
 async def root():
@@ -95,14 +216,26 @@ async def get_status_checks():
 # Contact Form Routes
 @api_router.post("/contact", response_model=ContactSubmissionResponse)
 async def submit_contact_form(input: ContactSubmissionCreate):
-    """Submit a contact form inquiry"""
+    """Submit a contact form inquiry and send email notification"""
     try:
         contact_obj = ContactSubmission(**input.model_dump())
         
         doc = contact_obj.model_dump()
         doc['created_at'] = doc['created_at'].isoformat()
         
+        # Save to database
         await db.contact_submissions.insert_one(doc)
+        
+        # Send email notification (non-blocking, don't fail if email fails)
+        try:
+            await send_notification_email(
+                name=doc['name'],
+                email=doc['email'],
+                phone=doc['phone'],
+                message=doc['message']
+            )
+        except Exception as email_error:
+            logger.error(f"Email sending failed but form saved: {email_error}")
         
         return ContactSubmissionResponse(
             id=doc['id'],
@@ -134,13 +267,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-# Configure logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
-)
-logger = logging.getLogger(__name__)
 
 @app.on_event("shutdown")
 async def shutdown_db_client():
