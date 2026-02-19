@@ -1,31 +1,22 @@
 import { Star, Quote } from 'lucide-react';
 
-const clientImages = [
-  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
-  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
-  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
-  "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
-  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
-  "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=srgb&fm=jpg&q=85&w=150&h=150&fit=crop",
-];
-
 const testimonials = [
   {
-    name: 'Rajesh Kumar',
-    role: 'Founder, FreshBite Foods',
-    content: 'Oracle Solutions transformed our packaging design completely. The new look helped us stand out on retail shelves and increased our sales by 40%. Their understanding of FMCG is exceptional.',
+    name: 'Varun Sharma',
+    role: 'Protinex, Danone',
+    content: 'Oracle Solutions has been a huge support for me and the brand Protinex over the last 3 years and has always delivered without fail.',
     rating: 5,
   },
   {
-    name: 'Priya Sharma',
-    role: 'Marketing Head, TechStart India',
-    content: 'Fast, professional, and creative. They delivered our entire brand identity and website within weeks. The AI-powered mockups saved us so much time in the approval process.',
+    name: 'Harikrishnan',
+    role: 'Reliance Industries Ltd.',
+    content: 'POSM designs for our new launch were stunning. OS understood our brand values and created designs that perfectly communicate our message.',
     rating: 5,
   },
   {
-    name: 'Amit Patel',
-    role: 'CEO, GreenLeaf Organics',
-    content: 'Working with Oracle Solutions has been a game-changer. Their A+ content for Amazon helped us achieve bestseller status. Truly a one-stop solution for all our creative needs.',
+    name: 'Dhairya Kajaria',
+    role: 'Marico',
+    content: 'Thanks for being our backup on any small or big requirements. You guys have truly been a breeze to work with and have always been reliable.',
     rating: 5,
   },
 ];
@@ -84,16 +75,16 @@ export const TestimonialsSection = () => {
 
               {/* Author */}
               <div className="flex items-center gap-4">
-                <img 
-                  src={clientImages[index]} 
-                  alt={testimonial.name}
-                  className="w-12 h-12 rounded-full object-cover border-2 border-[#2980B9]/30"
-                />
+                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#2980B9] to-[#154360] flex items-center justify-center">
+                  <span className="text-white font-outfit font-bold text-lg">
+                    {testimonial.name.charAt(0)}
+                  </span>
+                </div>
                 <div>
                   <h4 className="font-outfit font-semibold text-[#154360]">
                     {testimonial.name}
                   </h4>
-                  <p className="text-[#5D6D7E] text-xs">{testimonial.role}</p>
+                  <p className="text-[#5D6D7E] text-sm">{testimonial.role}</p>
                 </div>
               </div>
             </div>
