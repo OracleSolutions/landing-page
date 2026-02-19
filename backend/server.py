@@ -164,19 +164,21 @@ This enquiry was submitted via the Oracle Solutions website.
         msg.attach(MIMEText(text_content, 'plain'))
         msg.attach(MIMEText(html_content, 'html'))
         
-        # Create SSL context
+        # Create SSL context for port 465
         context = ssl.create_default_context()
         
-        # Send email using SSL
-        await aiosmtplib.send(
-            msg,
+        # Send email using SMTP_SSL (port 465)
+        smtp = aiosmtplib.SMTP(
             hostname=SMTP_SERVER,
             port=SMTP_PORT,
-            username=SMTP_USERNAME,
-            password=SMTP_PASSWORD,
             use_tls=True,
             tls_context=context
         )
+        
+        await smtp.connect()
+        await smtp.login(SMTP_USERNAME, SMTP_PASSWORD)
+        await smtp.send_message(msg)
+        await smtp.quit()
         
         logger.info(f"Email notification sent successfully to {NOTIFICATION_EMAIL}")
         return True
