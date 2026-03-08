@@ -9,6 +9,7 @@ import { ProcessSection } from "./components/ProcessSection";
 import { TestimonialsSection } from "./components/TestimonialsSection";
 import { Footer } from "./components/Footer";
 import { WhatsAppWidget } from "./components/WhatsAppWidget";
+import { BackToTop } from "./components/BackToTop";
 
 const LandingPage = () => {
   return (
@@ -47,6 +48,7 @@ function App() {
         </Routes>
       </BrowserRouter>
       <WhatsAppWidget />
+      <BackToTop />
     </div>
   );
 }
