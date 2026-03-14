@@ -175,7 +175,13 @@ export const Footer = () => {
               <li>
                 <div className="flex items-start gap-3 text-[#A9D8EC] text-sm">
                   <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                  <span>Mumbai, Maharashtra, India</span>
+                  <span>
+                    A wing Unit No. 2, Green Acre,<br />
+                    Ramchandra Lane Extension,<br />
+                    Off Malad Link Road,<br />
+                    Malad (W), Mumbai 400 064<br />
+                    Maharashtra, Bharat
+                  </span>
                 </div>
               </li>
             </ul>
