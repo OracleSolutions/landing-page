@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin, ArrowUpRight, Linkedin, Instagram, Twitter } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/1ox7n70b_logo%20white%404x.png";
 
@@ -197,9 +198,9 @@ export const Footer = () => {
             © {currentYear} Oracle Solutions. All rights reserved.
           </p>
           <div className="flex gap-6">
-            <a href="#" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
+            <Link to="/privacy-policy" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
               Privacy Policy
-            </a>
+            </Link>
             <a href="#" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
               Terms of Service
             </a>
