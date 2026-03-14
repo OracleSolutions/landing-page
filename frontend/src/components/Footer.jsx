@@ -201,9 +201,9 @@ export const Footer = () => {
             <Link to="/privacy-policy" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
               Privacy Policy
             </Link>
-            <a href="#" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
+            <Link to="/terms-of-service" className="text-[#5D6D7E] hover:text-[#A9D8EC] text-sm transition-colors">
               Terms of Service
-            </a>
+            </Link>
           </div>
         </div>
       </div>
