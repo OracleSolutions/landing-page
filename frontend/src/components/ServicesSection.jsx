@@ -17,7 +17,7 @@ const serviceImages = {
   retail: "https://images.unsplash.com/photo-1757800945942-cdc006f6f5eb?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   brochure: "https://images.unsplash.com/photo-1707299650048-46495b525d75?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
   brand: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/wk3zvcdn_corporate%20identity.png",
-  website: "https://images.unsplash.com/photo-1706700392626-5279fb90ae73?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+  website: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/vc78bedg_Gemini_Generated_Image_kmq56ckmq56ckmq5.png",
   ai: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/8ps7g0cv_ai%20visualization.png",
   corporate: "https://images.pexels.com/photos/9034771/pexels-photo-9034771.jpeg?w=800",
 };
