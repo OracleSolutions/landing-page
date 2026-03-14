@@ -10,6 +10,7 @@ import { TestimonialsSection } from "./components/TestimonialsSection";
 import { Footer } from "./components/Footer";
 import { WhatsAppWidget } from "./components/WhatsAppWidget";
 import { BackToTop } from "./components/BackToTop";
+import { PrivacyPolicy } from "./components/PrivacyPolicy";
 
 const LandingPage = () => {
   return (
@@ -44,6 +45,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<LandingPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="*" element={<LandingPage />} />
         </Routes>
       </BrowserRouter>
