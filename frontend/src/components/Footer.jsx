@@ -37,10 +37,10 @@ export const Footer = () => {
           
           <div className="relative z-10 space-y-6">
             <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-              Ready to <span className="text-[#5DADE2]">Accelerate</span> Your Brand?
+              Ready to <span className="text-[#5DADE2]">Strengthen</span> Your Brand Presence?
             </h2>
             <p className="text-[#A9D8EC] text-lg max-w-2xl mx-auto">
-              Let's discuss how Oracle Solutions can help your business move faster and look sharper.
+              Let's discuss how Oracle Solutions can deliver sharper design, faster execution, and meaningful brand impact.
             </p>
             <button
               onClick={() => scrollToSection('hero')}
