@@ -117,21 +117,6 @@ export const WhyChooseUs = () => {
             </div>
           ))}
         </div>
-
-        {/* Bottom CTA */}
-        <div className="mt-16 text-center">
-          <p className="text-[#5D6D7E] text-sm mb-4">
-            Ready to accelerate your brand?
-          </p>
-          <a
-            href="#hero"
-            className="inline-flex items-center gap-2 text-[#2980B9] hover:text-[#1A5276] font-medium transition-colors"
-            data-testid="why-us-cta"
-          >
-            Start Your Project
-            <Zap className="w-4 h-4" />
-          </a>
-        </div>
       </div>
 
       {/* Background decorations */}
