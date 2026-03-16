@@ -75,8 +75,7 @@ export const HeroSection = () => {
 
             {/* Headline */}
             <h1 className="font-outfit text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-              <span className="gradient-text">AI-Powered</span>
-              <span className="text-[#154360]"> Creative Design Agency for </span>
+              <span className="text-[#154360]">Creative Design Agency for </span>
               <span className="gradient-text">Growing Brands</span>
             </h1>
 
