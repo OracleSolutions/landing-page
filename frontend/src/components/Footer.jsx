@@ -67,8 +67,7 @@ export const Footer = () => {
               />
             </div>
             <p className="text-[#A9D8EC] text-base leading-relaxed">
-              Your execution velocity partner. Quality creative solutions for startups, 
-              MSMEs, and growing businesses.
+              Your execution velocity partner. Engineering the future of design for growing businesses. We combine generative AI with human curation to provide startups and MSMEs with a competitive creative edge at scale-up speed.
             </p>
             {/* Social Links */}
             <div className="flex gap-4">
