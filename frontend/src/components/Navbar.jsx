@@ -68,7 +68,7 @@ export const Navbar = () => {
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className="nav-link text-base font-semibold"
+                  className="nav-link text-base font-bold"
                   data-testid={`nav-${link.id}`}
                 >
                   {link.name}
