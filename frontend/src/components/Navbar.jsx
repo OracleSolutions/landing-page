@@ -44,7 +44,7 @@ export const Navbar = () => {
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+          <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
             <a
               href="#hero"
@@ -76,7 +76,7 @@ export const Navbar = () => {
               ))}
             </div>
 
-            {/* CTA Button */}
+            {/* CTA Button - Desktop */}
             <div className="hidden md:block">
               <Button
                 onClick={() => setIsModalOpen(true)}
@@ -87,46 +87,29 @@ export const Navbar = () => {
               </Button>
             </div>
 
-            {/* Mobile Menu Button */}
-            <button
-              className="md:hidden p-2 text-[#154360]"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              data-testid="mobile-menu-btn"
+            {/* CTA Button - Mobile */}
+            <Button
+              onClick={() => setIsModalOpen(true)}
+              className="btn-primary text-xs md:hidden"
+              data-testid="mobile-cta-btn"
             >
-              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+              Get Started
+            </Button>
           </div>
 
-          {/* Mobile Menu */}
-          {isMobileMenuOpen && (
-            <div
-              className="md:hidden absolute top-20 left-0 right-0 bg-white/98 backdrop-blur-xl border-b border-blue-100 py-6 shadow-lg"
-              data-testid="mobile-menu"
-            >
-              <div className="flex flex-col gap-4 px-4">
-                {navLinks.map((link) => (
-                  <button
-                    key={link.id}
-                    onClick={() => scrollToSection(link.id)}
-                    className="text-left text-[#154360] font-semibold text-base hover:text-[#2980B9] py-2 transition-colors"
-                    data-testid={`mobile-nav-${link.id}`}
-                  >
-                    {link.name}
-                  </button>
-                ))}
-                <Button
-                  onClick={() => {
-                    setIsMobileMenuOpen(false);
-                    setIsModalOpen(true);
-                  }}
-                  className="btn-primary mt-4"
-                  data-testid="mobile-cta-btn"
-                >
-                  Get Started
-                </Button>
-              </div>
-            </div>
-          )}
+          {/* Mobile Navigation Bar - Always visible */}
+          <div className="md:hidden flex items-center justify-between gap-1 pb-2 -mt-1 overflow-x-auto scrollbar-hide" data-testid="mobile-nav-bar">
+            {navLinks.map((link) => (
+              <button
+                key={link.id}
+                onClick={() => scrollToSection(link.id)}
+                className="text-[#154360] font-semibold text-[11px] tracking-wide hover:text-[#2980B9] py-1.5 px-1 whitespace-nowrap transition-colors flex-shrink-0"
+                data-testid={`mobile-nav-${link.id}`}
+              >
+                {link.name}
+              </button>
+            ))}
+          </div>
         </div>
       </nav>
 
