@@ -27,10 +27,10 @@ export const Navbar = () => {
   };
 
   const navLinks = [
-    { name: 'Services', id: 'services' },
-    { name: 'Why Us', id: 'why-us' },
-    { name: 'Process', id: 'process' },
-    { name: 'Testimonials', id: 'testimonials' },
+    { name: 'WHAT WE DO', id: 'services' },
+    { name: 'WHY US', id: 'why-us' },
+    { name: 'HOW WE DO IT', id: 'process' },
+    { name: 'TESTIMONIALS', id: 'testimonials' },
   ];
 
   return (
