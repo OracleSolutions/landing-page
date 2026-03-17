@@ -87,30 +87,48 @@ export const Navbar = () => {
               </Button>
             </div>
 
-            {/* CTA Button - Mobile */}
-            <Button
-              onClick={() => setIsModalOpen(true)}
-              className="btn-primary text-xs md:hidden"
-              data-testid="mobile-cta-btn"
+            {/* Mobile Menu Button */}
+            <button
+              className="md:hidden p-3 text-[#154360] rounded-lg active:bg-[#154360]/10"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label="Toggle menu"
+              data-testid="mobile-menu-btn"
             >
-              Get Started
-            </Button>
-          </div>
-
-          {/* Mobile Navigation Bar - Always visible */}
-          <div className="md:hidden flex items-center justify-between gap-1 pb-2 -mt-1 overflow-x-auto scrollbar-hide" data-testid="mobile-nav-bar">
-            {navLinks.map((link) => (
-              <button
-                key={link.id}
-                onClick={() => scrollToSection(link.id)}
-                className="text-[#154360] font-semibold text-[11px] tracking-wide hover:text-[#2980B9] py-1.5 px-1 whitespace-nowrap transition-colors flex-shrink-0"
-                data-testid={`mobile-nav-${link.id}`}
-              >
-                {link.name}
-              </button>
-            ))}
+              {isMobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
+            </button>
           </div>
         </div>
+
+        {/* Mobile Dropdown Menu */}
+        {isMobileMenuOpen && (
+          <div
+            className="md:hidden bg-white border-t border-blue-100 shadow-xl"
+            data-testid="mobile-menu"
+          >
+            <div className="flex flex-col px-4 py-4">
+              {navLinks.map((link) => (
+                <button
+                  key={link.id}
+                  onClick={() => scrollToSection(link.id)}
+                  className="text-left text-[#154360] font-semibold text-base hover:text-[#2980B9] hover:bg-[#E8F6FC] py-3 px-3 rounded-lg transition-colors"
+                  data-testid={`mobile-nav-${link.id}`}
+                >
+                  {link.name}
+                </button>
+              ))}
+              <Button
+                onClick={() => {
+                  setIsMobileMenuOpen(false);
+                  setIsModalOpen(true);
+                }}
+                className="btn-primary mt-3"
+                data-testid="mobile-cta-btn"
+              >
+                Get Started
+              </Button>
+            </div>
+          </div>
+        )}
       </nav>
 
       {/* Contact Modal */}
