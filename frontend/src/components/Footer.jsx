@@ -43,7 +43,7 @@ export const Footer = () => {
               Let's discuss how Oracle Solutions can deliver sharper design, faster execution, and meaningful brand impact.
             </p>
             <button
-              onClick={() => scrollToSection('hero')}
+              onClick={() => scrollToSection('contact-form')}
               className="btn-primary inline-flex items-center gap-2 text-lg mt-4"
               data-testid="footer-cta-btn"
             >

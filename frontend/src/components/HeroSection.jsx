@@ -156,6 +156,7 @@ export const HeroSection = () => {
             </a>
           </div>
           <div
+            id="contact-form"
             className="glass rounded-3xl p-8 lg:p-10 animate-fade-in-up"
             style={{ animationDelay: '0.2s' }}
           >
