@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, ArrowUpRight, Linkedin } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/1ox7n70b_logo%20white%404x.png";
@@ -75,10 +75,10 @@ export const Footer = () => {
                 href="https://www.linkedin.com/company/oracle-solutions-mumbai/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
+                className="w-10 h-10 rounded-lg overflow-hidden hover:opacity-80 transition-opacity"
                 data-testid="social-linkedin"
               >
-                <Linkedin className="w-4 h-4 text-[#A9D8EC]" />
+                <img src="https://customer-assets.emergentagent.com/job_cc65f67f-e38b-4e30-b2e7-368cf9a00695/artifacts/vuhjcegx_81864502_linkdin%20app%20icon.jpg" alt="LinkedIn" className="w-full h-full object-cover" />
               </a>
             </div>
           </div>
