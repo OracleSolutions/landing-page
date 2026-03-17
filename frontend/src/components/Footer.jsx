@@ -72,7 +72,7 @@ export const Footer = () => {
             {/* Social Links */}
             <div className="flex gap-4">
               <a
-                href="https://www.linkedin.com/in/oraclesolutions/"
+                href="https://www.linkedin.com/company/oracle-solutions-mumbai/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
