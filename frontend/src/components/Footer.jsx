@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, ArrowUpRight, Linkedin, Instagram, Twitter } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUpRight, Linkedin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/1ox7n70b_logo%20white%404x.png";
@@ -72,25 +72,13 @@ export const Footer = () => {
             {/* Social Links */}
             <div className="flex gap-4">
               <a
-                href="#"
+                href="https://www.linkedin.com/in/oraclesolutions/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
                 data-testid="social-linkedin"
               >
                 <Linkedin className="w-4 h-4 text-[#A9D8EC]" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
-                data-testid="social-instagram"
-              >
-                <Instagram className="w-4 h-4 text-[#A9D8EC]" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 rounded-lg bg-[#1A5276] border border-[#2980B9]/30 flex items-center justify-center hover:bg-[#2980B9]/30 hover:border-[#5DADE2]/50 transition-colors"
-                data-testid="social-twitter"
-              >
-                <Twitter className="w-4 h-4 text-[#A9D8EC]" />
               </a>
             </div>
           </div>
