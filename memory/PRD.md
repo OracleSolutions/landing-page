@@ -1,59 +1,34 @@
 # Oracle Solutions - Creative Services Landing Page
 
 ## Original Problem Statement
-Build a landing page for Oracle Solutions - a creative services agency targeting startups, MSMEs, and small businesses who need quality creative work without high-end agency budgets. The page should have a strong headline with CTA form, showcase services, explain why choose Oracle, display process workflow, and show client testimonials.
-
-## User Choices
-- Basic contact form fields: Name, Email, Phone, Message
-- Store form submissions in database only (no email notification)
-- Multi-page/single-page: Designer's choice for best UX
-- Use relevant stock images for creative services theme
+Build a landing page for Oracle Solutions - a creative services agency targeting startups, MSMEs, and small businesses. The page should have a strong headline with CTA form, communicate the value proposition, and be inspired by html.favdevs.com/aximo with colors/testimonials from oracledesignsolutions.com.
 
 ## Architecture
 - **Frontend**: React + Tailwind CSS + Shadcn UI components
-- **Backend**: FastAPI with MongoDB
-- **Database**: MongoDB (contact_submissions collection)
+- **Backend**: FastAPI with MongoDB + SMTP email notifications
+- **Database**: MongoDB (contacts collection)
 
-## User Personas
-1. **Startup Founders**: Need brand identity, website, and marketing materials
-2. **MSME Owners**: Need packaging, retail displays, e-commerce creatives
-3. **Marketing Managers**: Need ongoing creative support across channels
-
-## Core Requirements (Static)
-- Hero section with headline and embedded contact form
-- 9 core services showcase
-- Why Choose Us section with 6 value propositions
-- 5-step process workflow
-- Client testimonials
-- Responsive design (mobile-friendly)
-- Dark mode aesthetic (Aximo-inspired)
-
-## What's Been Implemented (December 2025)
-- [x] Full landing page with all sections
-- [x] Contact form with validation and success states
-- [x] Backend API for contact form submission (POST /api/contact)
-- [x] MongoDB storage for contact submissions
-- [x] Smooth scroll navigation
-- [x] Mobile-responsive design with hamburger menu
-- [x] Glassmorphism effects and animations
-- [x] Gradient text and glow effects
+## What's Been Implemented
+- [x] Full landing page: Hero, Services (9), Why Us (6), Process (5-step), Testimonials, Footer
+- [x] Blue gradient theme based on user's logo
+- [x] Contact form (hero + pop-up modal) with multi-select services dropdown
+- [x] Backend API: POST /api/contact (saves to MongoDB + sends email via SMTP)
+- [x] SMTP email notifications to info@oraclesolutions.in
+- [x] WhatsApp floating widget + Call Now / WhatsApp Us hero CTAs
+- [x] Back to Top button
+- [x] Privacy Policy and Terms of Service pages
+- [x] Updated logos, testimonials, images per user feedback
+- [x] Consistent section subheadings (text-lg) across all sections (Feb 2026)
+- [x] Replaced Corporate AVs image with relevant conference/presentation image (Feb 2026)
 
 ## API Endpoints
-- `POST /api/contact` - Submit contact form
-- `GET /api/contact` - Get all submissions (admin)
-- `GET /api/` - Health check
+- `POST /api/contact` - Submit contact form (saves to DB + sends email)
 
-## Next Tasks (Prioritized Backlog)
-### P0 - Critical
-- None (MVP complete)
+## Prioritized Backlog
+### P1
+- Google Analytics (GA4), GTM, Google Ads tracking (pending user IDs)
+- Add favicon for browser tab
 
-### P1 - High Priority
-- Add email notification integration for form submissions
-- Add portfolio/case studies section with real work samples
-- Implement admin dashboard for viewing submissions
-
-### P2 - Nice to Have
-- Add blog/resources section
-- Implement multi-language support
-- Add live chat widget
-- Analytics integration (Google Analytics)
+### P2
+- WATI API integration for WhatsApp (pending user credentials)
+- CSS organization improvements

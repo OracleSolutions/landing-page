@@ -19,7 +19,7 @@ const serviceImages = {
   brand: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/wk3zvcdn_corporate%20identity.png",
   website: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/vc78bedg_Gemini_Generated_Image_kmq56ckmq56ckmq5.png",
   ai: "https://customer-assets.emergentagent.com/job_msme-creative-lab/artifacts/8ps7g0cv_ai%20visualization.png",
-  corporate: "https://images.pexels.com/photos/9034771/pexels-photo-9034771.jpeg?w=800",
+  corporate: "https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
 };
 
 const services = [
@@ -101,7 +101,7 @@ export const ServicesSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
-          <span className="text-[#2980B9] font-medium text-base tracking-wider uppercase">
+          <span className="text-[#2980B9] font-medium text-lg tracking-wider uppercase">
             What We Do
           </span>
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">

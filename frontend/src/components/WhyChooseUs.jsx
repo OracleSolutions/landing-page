@@ -55,7 +55,7 @@ export const WhyChooseUs = () => {
         {/* Section Header with Image */}
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-4">
-            <span className="text-[#2980B9] font-medium text-sm tracking-wider uppercase">
+            <span className="text-[#2980B9] font-medium text-lg tracking-wider uppercase">
               The Oracle Advantage
             </span>
             <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">

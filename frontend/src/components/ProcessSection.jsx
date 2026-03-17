@@ -67,7 +67,7 @@ export const ProcessSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
-          <span className="text-[#2980B9] font-medium text-base tracking-wider uppercase">
+          <span className="text-[#2980B9] font-medium text-lg tracking-wider uppercase">
             How We Work
           </span>
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
