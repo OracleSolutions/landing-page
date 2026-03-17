@@ -63,7 +63,19 @@ export const HeroSection = () => {
         backgroundPosition: 'center',
       }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      {/* AI Effects - Neural grid + Floating particles + Aurora */}
+      <div className="ai-grid" />
+      <div className="ai-aurora" />
+      <div className="ai-particles">
+        <div className="dot" style={{ left: '5%', top: '50%' }} />
+        <div className="dot" />
+        <div className="dot" />
+        <div className="dot" />
+        <div className="dot" />
+        <div className="dot" />
+      </div>
+      <div className="ai-scanline" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-8 animate-fade-in-up">

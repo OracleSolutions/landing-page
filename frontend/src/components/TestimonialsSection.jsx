@@ -38,7 +38,7 @@ export const TestimonialsSection = () => {
             Client Love
           </span>
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
-            What Our <span className="gradient-text">Clients Say</span>
+            What Our <span className="ai-shimmer">Clients Say</span>
           </h2>
           <p className="text-[#5D6D7E] max-w-2xl mx-auto text-lg">
             Don't just take our word for it—hear from businesses we've helped grow.

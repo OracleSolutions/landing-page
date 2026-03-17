@@ -64,6 +64,13 @@ export const ProcessSection = () => {
         background: 'linear-gradient(180deg, #A9D8EC 0%, #C0E4F2 50%, #D4EDF7 100%)',
       }}
     >
+      {/* AI scanline effect */}
+      <div className="ai-scanline" style={{ animationDelay: '4s' }} />
+      <div className="ai-particles">
+        <div className="dot" style={{ left: '85%', top: '15%' }} />
+        <div className="dot" />
+        <div className="dot" />
+      </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
@@ -71,7 +78,7 @@ export const ProcessSection = () => {
             How We Work
           </span>
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
-            Our <span className="gradient-text">Process</span>
+            Our <span className="ai-shimmer">Process</span>
           </h2>
           <p className="text-[#5D6D7E] max-w-2xl mx-auto text-lg">
             A streamlined approach that ensures quality, speed, and collaboration at every step.

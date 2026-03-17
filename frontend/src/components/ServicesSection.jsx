@@ -98,6 +98,13 @@ export const ServicesSection = () => {
         background: 'linear-gradient(180deg, #E8F6FC 0%, #D4EDF7 100%)',
       }}
     >
+      {/* AI floating particles */}
+      <div className="ai-particles">
+        <div className="dot" style={{ left: '10%', top: '20%' }} />
+        <div className="dot" />
+        <div className="dot" />
+        <div className="dot" />
+      </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 space-y-4">
@@ -105,7 +112,7 @@ export const ServicesSection = () => {
             What We Do
           </span>
           <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
-            Our Core <span className="gradient-text">Services</span>
+            Our Core <span className="ai-shimmer">Services</span>
           </h2>
           <p className="text-[#5D6D7E] max-w-2xl mx-auto text-lg">
             End-to-end creative solutions across print, digital, and retail—all under one roof.

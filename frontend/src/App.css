@@ -256,3 +256,195 @@ section[id] {
 .card-shadow-hover:hover {
     box-shadow: 0 12px 40px rgba(41, 128, 185, 0.15);
 }
+
+/* ========== AI-Inspired Subtle Effects ========== */
+
+/* Floating particles */
+@keyframes float-particle {
+    0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-120px) translateX(30px); opacity: 0; }
+}
+
+@keyframes float-particle-alt {
+    0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+    10% { opacity: 0.7; }
+    90% { opacity: 0.7; }
+    100% { transform: translateY(-100px) translateX(-20px); opacity: 0; }
+}
+
+.ai-particles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.ai-particles .dot {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: rgba(41, 128, 185, 0.3);
+    animation: float-particle 8s ease-in-out infinite;
+}
+
+.ai-particles .dot:nth-child(2) {
+    width: 3px; height: 3px;
+    left: 15%; top: 60%;
+    background: rgba(93, 173, 226, 0.4);
+    animation: float-particle-alt 10s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+.ai-particles .dot:nth-child(3) {
+    width: 5px; height: 5px;
+    left: 75%; top: 70%;
+    background: rgba(41, 128, 185, 0.25);
+    animation: float-particle 12s ease-in-out infinite;
+    animation-delay: 3s;
+}
+
+.ai-particles .dot:nth-child(4) {
+    width: 3px; height: 3px;
+    left: 50%; top: 80%;
+    background: rgba(93, 173, 226, 0.35);
+    animation: float-particle-alt 9s ease-in-out infinite;
+    animation-delay: 5s;
+}
+
+.ai-particles .dot:nth-child(5) {
+    width: 4px; height: 4px;
+    left: 90%; top: 40%;
+    background: rgba(41, 128, 185, 0.2);
+    animation: float-particle 11s ease-in-out infinite;
+    animation-delay: 2s;
+}
+
+.ai-particles .dot:nth-child(6) {
+    width: 3px; height: 3px;
+    left: 30%; top: 30%;
+    background: rgba(243, 156, 18, 0.25);
+    animation: float-particle-alt 14s ease-in-out infinite;
+    animation-delay: 4s;
+}
+
+/* Gradient shimmer for headings */
+@keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+}
+
+.ai-shimmer {
+    background: linear-gradient(
+        90deg,
+        #2980B9 0%,
+        #5DADE2 25%,
+        #85C1E9 50%,
+        #5DADE2 75%,
+        #2980B9 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 6s linear infinite;
+}
+
+/* Soft pulse glow on cards */
+@keyframes soft-pulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(21, 67, 96, 0.08); }
+    50% { box-shadow: 0 4px 25px rgba(41, 128, 185, 0.15); }
+}
+
+.service-card {
+    animation: soft-pulse 4s ease-in-out infinite;
+}
+
+.service-card:nth-child(2) { animation-delay: 0.5s; }
+.service-card:nth-child(3) { animation-delay: 1s; }
+.service-card:nth-child(4) { animation-delay: 1.5s; }
+.service-card:nth-child(5) { animation-delay: 2s; }
+.service-card:nth-child(6) { animation-delay: 2.5s; }
+.service-card:nth-child(7) { animation-delay: 3s; }
+.service-card:nth-child(8) { animation-delay: 3.5s; }
+.service-card:nth-child(9) { animation-delay: 4s; }
+
+/* Neural grid dot pattern overlay */
+.ai-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-image: radial-gradient(circle, rgba(41, 128, 185, 0.08) 1px, transparent 1px);
+    background-size: 32px 32px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+
+/* Slow aurora gradient shift */
+@keyframes aurora {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.ai-aurora {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.08;
+    background: linear-gradient(135deg, #2980B9, #5DADE2, #85C1E9, #F39C12, #2980B9);
+    background-size: 400% 400%;
+    animation: aurora 15s ease infinite;
+}
+
+/* Subtle scan line effect */
+@keyframes scanline {
+    0% { top: -10%; }
+    100% { top: 110%; }
+}
+
+.ai-scanline {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, rgba(93, 173, 226, 0.3) 50%, transparent 100%);
+    pointer-events: none;
+    z-index: 1;
+    animation: scanline 8s linear infinite;
+}
+
+/* Connection lines between elements */
+@keyframes draw-line {
+    0% { width: 0; opacity: 0; }
+    50% { opacity: 0.15; }
+    100% { width: 100%; opacity: 0; }
+}
+
+/* Breathing glow for badges/highlights */
+@keyframes breathe {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+}
+
+.ai-breathe {
+    animation: breathe 3s ease-in-out infinite;
+}
+
+/* Responsive: reduce effects on mobile */
+@media (max-width: 768px) {
+    .ai-particles .dot:nth-child(n+4) {
+        display: none;
+    }
+    .ai-grid {
+        background-size: 40px 40px;
+    }
+    .service-card {
+        animation: none;
+    }
+}

@@ -52,6 +52,8 @@ export const WhyChooseUs = () => {
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* AI aurora overlay */}
+        <div className="ai-aurora" style={{ borderRadius: '1rem' }} />
         {/* Section Header with Image */}
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-4">
@@ -59,7 +61,7 @@ export const WhyChooseUs = () => {
               The Oracle Advantage
             </span>
             <h2 className="font-outfit text-3xl sm:text-4xl lg:text-5xl font-bold text-[#154360]">
-              Why Choose <span className="gradient-text">Oracle Solutions</span>?
+              Why Choose <span className="ai-shimmer">Oracle Solutions</span>?
             </h2>
             <p className="text-[#5D6D7E] text-lg leading-relaxed">
               We're your execution velocity partner—ensuring your brand moves faster 
@@ -96,7 +98,7 @@ export const WhyChooseUs = () => {
               <div className="glass rounded-2xl p-8 h-full transition-transform duration-300 hover:-translate-y-1 border border-[#2980B9]/10">
                 {/* Highlight Badge */}
                 <div className="absolute -top-3 right-6">
-                  <span className="px-4 py-1.5 rounded-full bg-gradient-to-r from-[#F39C12] to-[#E67E22] text-white text-xs font-bold shadow-md">
+                  <span className="px-4 py-1.5 rounded-full bg-gradient-to-r from-[#F39C12] to-[#E67E22] text-white text-xs font-bold shadow-md ai-breathe">
                     {reason.highlight}
                   </span>
                 </div>
