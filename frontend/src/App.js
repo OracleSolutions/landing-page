@@ -9,6 +9,7 @@ import { ProcessSection } from "./components/ProcessSection";
 import { TestimonialsSection } from "./components/TestimonialsSection";
 import { Footer } from "./components/Footer";
 import { WhatsAppWidget } from "./components/WhatsAppWidget";
+import { Star } from 'lucide-react';
 import { BackToTop } from "./components/BackToTop";
 import { PrivacyPolicy } from "./components/PrivacyPolicy";
 import { TermsOfService } from "./components/TermsOfService";
@@ -19,6 +20,23 @@ const LandingPage = () => {
       <Navbar />
       <main>
         <HeroSection />
+        {/* Services Ticker */}
+        <div className="border-y border-[#2980B9]/20 py-8 overflow-hidden bg-[#154360]">
+          <div className="marquee-container">
+            <div className="marquee-content flex items-center gap-16">
+              {[...Array(3)].map((_, setIndex) => (
+                <div key={setIndex} className="flex items-center gap-16">
+                  {['Brand Identity', 'Packaging Design', 'E-commerce', 'Social Media', 'Retail', 'Web Design', 'AI Mockups'].map((item, i) => (
+                    <span key={`${setIndex}-${i}`} className="font-outfit text-2xl font-bold text-white/80 whitespace-nowrap flex items-center gap-6">
+                      {item}
+                      <Star className="w-5 h-5 text-[#F39C12]" />
+                    </span>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
         <ServicesSection />
         <WhyChooseUs />
         <ProcessSection />

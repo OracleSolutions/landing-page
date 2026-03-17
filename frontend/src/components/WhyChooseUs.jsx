@@ -31,7 +31,7 @@ const reasons = [
     icon: Building2,
     title: 'Industry Expertise',
     description: 'Deep understanding of retail, FMCG, and digital ecosystems.',
-    highlight: '10+ Years',
+    highlight: '20+ Years',
   },
   {
     icon: Layers,
@@ -78,7 +78,7 @@ export const WhyChooseUs = () => {
             </div>
             {/* Floating stat card */}
             <div className="absolute -bottom-6 -left-6 glass rounded-xl p-4 shadow-xl border border-[#2980B9]/20">
-              <div className="text-3xl font-outfit font-bold text-[#F39C12]">10+</div>
+              <div className="text-3xl font-outfit font-bold text-[#F39C12]">20+</div>
               <div className="text-[#5D6D7E] text-sm">Years Experience</div>
             </div>
           </div>
